@@ -294,7 +294,7 @@ Los analíticos y el historial se interpretan junto con los aportes documentados
         <a href="#641-applications-wireframes">6.4.1. Applications Wireframes</a><br>
         <a href="#642-applications-wireflow-diagrams">6.4.2. Applications Wireflow Diagrams</a><br>
         <a href="#643-applications-mock-ups">6.4.3. Applications Mock-ups</a><br>
-        <a href="#644-applications-user-flow-diagrams">6.4.4. Applications User Flow Diagrams</a><br>
+        <a href="#644-applications-user-flow-diagrams">. Applications User Flow Diagrams</a><br>
         </ul>
     <a href="#65-applications-prototyping">6.5. Applications Prototyping</a><br>
     </ul>
@@ -3202,30 +3202,33 @@ La vista reúne las preferencias de notificaciones y la programación del riego 
 
 #### 6.4.4. Applications User Flow Diagrams
 
-Los diagramas presentan las rutas principales y alternativas de AquaSave para usuarios principiantes y expertos. Cada recorrido conecta los mock-ups de las pantallas web y móvil con las acciones que realiza el usuario y los estados que devuelve el sistema.
+Los diagramas presentan los recorridos de AquaSave para usuarios principiantes y expertos. Cada flujo muestra el punto de partida, las decisiones del usuario, las rutas alternativas y el resultado esperado. Las capturas de Figma ilustran las pantallas principales: el flujo de acceso muestra ejemplos web y móvil, mientras que los otros dos muestran ejemplos de la versión móvil.
 
 **User Goal 1: Registrarse o iniciar sesión en AquaSave**
 
-El recorrido comienza en Inicio de sesión. Si el usuario ya tiene una cuenta, ingresa su correo y contraseña y accede a Inicio tras la validación. Si todavía no tiene cuenta, abre Registro, completa sus datos, elige su nivel de experiencia y confirma el formulario. Si faltan campos o las credenciales son incorrectas, la aplicación muestra un aviso y permite corregirlos.
+El recorrido empieza en la pantalla de inicio de sesión. Si el usuario ya tiene una cuenta, ingresa su correo y contraseña. Si no la tiene, selecciona **Regístrate**, completa sus datos y elige su nivel de experiencia. Cuando la validación es correcta, accede a **Inicio**. Si hay campos incompletos o datos incorrectos, la aplicación muestra un aviso y permite volver a intentar.
 
-![Flujo web y móvil de registro e inicio de sesión](image/userflow-login.png)
+<p align="center">
+  <img src="image/userflow-login.png" alt="User Flow 1: registro e inicio de sesión en AquaSave, con pantallas web y móvil" width="1000">
+</p>
 
 **User Goal 2: Agregar un nuevo dispositivo IoT**
 
-Desde Mis plantas, el usuario inicia el alta con Agregar planta. Selecciona la especie, completa los datos y la ubicación, revisa las instrucciones de conexión y confirma el registro. Si falta un dato obligatorio, puede volver al paso correspondiente. Si el dispositivo aún no envía lecturas, la planta permanece registrada y la aplicación muestra que todavía no hay datos del equipo.
+Desde **Mis plantas**, el usuario selecciona **Agregar planta**, elige la especie, completa los datos y la ubicación, revisa las instrucciones del equipo y confirma el registro. Si falta un dato obligatorio, puede corregirlo antes de continuar. Con la planta registrada, puede vincular el dispositivo mediante el código de **Ver detalles** o dejar la vinculación para después. La aplicación muestra las lecturas cuando el equipo las envía; mientras tanto, la planta permanece registrada sin lecturas.
 
-![Flujo web y móvil de alta y conexión del dispositivo](image/userflow-agregar-dispositivo.png)
+<p align="center">
+  <img src="image/userflow-agregar-dispositivo.png" alt="User Flow 2: registro de una planta, vinculación del dispositivo y verificación de lecturas" width="1000">
+</p>
 
 **User Goal 3: Registrar y consultar una planta**
 
-Desde Mis plantas, el usuario registra una planta o selecciona una que ya existe. En Detalles consulta la especie y sus cuidados; desde Inicio revisa el estado y la orientación disponible. Si desea ampliar la información, abre el Asistente y realiza una consulta sobre esa planta. Si la especie no aparece en el catálogo, puede elegir Otra planta. Si no hay lecturas, puede consultar cuidados generales sin interpretar la ausencia de datos como una medición.
+Desde **Mis plantas**, el usuario selecciona una planta existente o registra una nueva. Si la especie no figura en el catálogo, puede elegir **Otra planta**. En **Ver detalles** consulta la especie y sus cuidados; en **Inicio** revisa el estado y la orientación disponible. Si no hay lecturas, puede consultar los cuidados generales. Si necesita más información, abre el **Asistente**, selecciona la planta y escribe su pregunta. La consulta al asistente no envía órdenes de riego.
 
-![Flujo web y móvil de registro y consulta de una planta](image/userflow-registrar-planta-huerto.png)
+<p align="center">
+  <img src="image/userflow-registrar-planta-huerto.png" alt="User Flow 3: registro y consulta de una planta, revisión de cuidados y acceso al asistente" width="1000">
+</p>
 
 **Tablero editable:** [User Flows de AquaSave en Miro](https://miro.com/app/board/uXjVJHRMhjA=/?share_link_id=284169649022).
-
-
-**Tablero editable de los flujos:** [User Flows de AquaSave en Miro](https://miro.com/app/board/uXjVJHRMhjA=/?share_link_id=284169649022).
 
 ### 6.5. Applications Prototyping
 
