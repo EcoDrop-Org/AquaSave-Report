@@ -4320,10 +4320,19 @@ El material audiovisual disponible se incluye como presentación general del pro
     <img src="image/about-the-product-tb2.png" alt="Captura del video About-the-Product de AquaSave" width="1000">
 </p>
 
-**Duración del video:** 01:41
+**Duración del video:** 00:01:41
 
-**Enlace del vídeo:**  [Video About-the-Product](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202311220_upc_edu_pe/IQBv_9ocj_cPQYD4ktQd9cX7Ac5liYsoI7iJ9C_7PVhuVac?e=5l1CnO&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxNb2RlIjoidmlldyJ9fQ%3D%3D)
+**Descripción del contenido por intervalos**
 
+| Intervalo | Contenido |
+| :--- | :--- |
+| 00:00:00 – 00:01:02 | Presentación de AquaSave y explicación general de su propuesta para el cuidado de plantas. |
+| 00:01:02 – 00:01:41 | Tramo final del video, en el que se incluye el testimonio de un usuario entrevistado. El testimonio comienza en el minuto 01:02. |
+
+**Enlaces del video**
+
+- [Ver About-the-Product en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202311220_upc_edu_pe/IQBv_9ocj_cPQYD4ktQd9cX7Ac5liYsoI7iJ9C_7PVhuVac?e=5l1CnO&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxNb2RlIjoidmlldyJ9fQ%3D%3D)
+- [Ver About-the-Product en YouTube](https://youtu.be/0LdCiMuyWXk)
 
 ---
 
@@ -4354,35 +4363,31 @@ El material audiovisual disponible se incluye como presentación general del pro
 
 ### Video About-the-Team
 
-El apartado About-the-Team tiene como finalidad presentar el proceso de trabajo de EcoDrop en AquaSave y relacionarlo con los aprendizajes del equipo. Su enfoque comprende la investigación de las necesidades de los usuarios, la definición de requisitos, las decisiones de arquitectura, la implementación de los productos y la elaboración del informe.
+El video presenta cómo trabajó el equipo EcoDrop en AquaSave y qué aprendió durante el proyecto. Los integrantes comparten su experiencia en la investigación de las necesidades de los usuarios, la definición de requisitos, el diseño de la arquitectura, la implementación y la elaboración del informe.
 
-La presentación se organiza en torno a la coordinación del grupo, las decisiones adoptadas y los ajustes realizados a partir de la retroalimentación. Entre los temas del proyecto se encuentran la diferenciación entre usuarios principiantes y expertos, la coherencia entre el reporte y la implementación, y la incorporación de recomendaciones y de un asistente apoyados por inteligencia artificial.
+**Duración del video:** 00:07:54
 
-**Integrantes de EcoDrop**
+**Pauta de secuencias**
 
-- Gutiérrez Condo, Maylhy Olinda.
-- Roca Tineo, Steven Mathew.
-- Rodríguez Rodríguez, Luis Piero.
-- Román Pajuelo, Luis Gustavo.
-- Luyo Correa, Sandra Paula.
+| Intervalo (hh:mm:ss) | Contenido |
+| :--- | :--- |
+| 00:00:00 – 00:00:05 | Apertura del video. |
+| 00:00:05 – 00:02:11 | Intervención de Maylhy Olinda Gutiérrez Condo. |
+| 00:02:11 – 00:04:00 | Intervención de Steven Mathew Roca Tineo. |
+| 00:04:00 – 00:05:04 | Intervención de Sandra Paula Luyo Correo. |
+| 00:05:04 – 00:06:41 | Intervención de Luis Piero Rodríguez Rodríguez. |
+| 00:06:41 – 00:07:54 | Intervención de Luis Gustavo Román Pajuelo. |
 
-**Organización del contenido**
-
-1. **Presentación del equipo y del proyecto:** propósito de AquaSave y necesidades de los usuarios a quienes se dirige.
-2. **Proceso de trabajo:** coordinación, revisión de requisitos, diseño de la solución y relación entre los productos y el informe.
-3. **Retrospectiva:** decisiones, dificultades y aprendizajes obtenidos durante el desarrollo del proyecto.
-4. **Participación individual:** actividades y experiencias de cada integrante, acompañadas de ejemplos de su contribución.
-5. **Cierre:** reflexión sobre la comunicación dentro del equipo y la explicación del proyecto a usuarios y audiencias técnicas.
-
-La relación con el Student Outcome 3 se centra en comunicar ideas y resultados de ingeniería de manera efectiva. La comunicación oral permite explicar las necesidades de los usuarios y sustentar decisiones de diseño; la comunicación escrita se refleja en las historias, los diagramas, la documentación de los servicios y el informe del proyecto.
+El video se relaciona con el Student Outcome 3 porque los integrantes comunican oralmente sus aportes y aprendizajes. La comunicación escrita se refleja en las historias de usuario, los diagramas, la documentación de los servicios y el informe del proyecto.
 
 <p align="center">
   <img src="image/about-the-team-tb2.png" alt="Portada del video About-the-Team de EcoDrop — AquaSave" width="1000">
 </p>
 
-**Enlace del video About-the-Team**
+**Enlaces del video About-the-Team**
 
-[Ver video About-the-Team en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202311220_upc_edu_pe/IQAWNU7sgsPYSY9IyeG-Fp57AVA4YmoSj426cWuqCUSlfrc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=VO71CA)
+- [Ver en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202311220_upc_edu_pe/IQAWNU7sgsPYSY9IyeG-Fp57AVA4YmoSj426cWuqCUSlfrc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxNb2RlIjoidmlldyJ9fQ%3D%3D&e=VO71CA)
+- [Ver en YouTube](https://youtu.be/_4MvsEttgLk)
 
 ---
 
