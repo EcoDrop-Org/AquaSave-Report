@@ -3085,7 +3085,7 @@ Los wireflows relacionan pantallas con los pasos de tres objetivos del usuario. 
 
 #### 6.4.3. Applications Mock-ups
 
-Las siguientes capturas muestran la interfaz web de AquaSave y sirven como referencia visual de los mock-ups. El recorrido abarca el acceso a la cuenta, la consulta de una planta, el asistente, los indicadores de riego y el perfil. En las pantallas autenticadas, el menú lateral mantiene las opciones en la misma posición y destaca la sección activa. Los iconos acompañan a los textos y las tarjetas agrupan los datos y las acciones relacionadas.
+Los siguientes mock-ups presentan el diseño propuesto de AquaSave para web y móvil. La versión web utiliza un menú lateral para acceder a las secciones principales, mientras que la versión móvil dispone los controles de navegación en una barra inferior. Las pantallas conservan los mismos nombres y organizan la información de cada planta mediante tarjetas, etiquetas y mensajes de estado.
 
 **Mock-ups de la aplicación web**
 
@@ -3199,61 +3199,31 @@ La vista reúne las preferencias de notificaciones y la programación del riego 
 
 **Archivo editable:** [Diseño de AquaSave en Figma](https://www.figma.com/design/pZztbeAUfk1x363ScNolMg/AquaSave?node-id=0-1).
 
+
 #### 6.4.4. Applications User Flow Diagrams
 
-Los User Flows desarrollan los tres User Goals definidos en los wireflows. Cada recorrido relaciona el punto de entrada, las pantallas, las decisiones y el resultado esperado, incluyendo rutas alternativas ante datos inválidos o información no disponible. Se mantiene la misma lógica de negocio en web y Android, adaptando la disposición de los controles a cada dispositivo.
+Los diagramas presentan las rutas principales y alternativas de AquaSave para usuarios principiantes y expertos. Cada recorrido conecta los mock-ups de las pantallas web y móvil con las acciones que realiza el usuario y los estados que devuelve el sistema.
 
 **User Goal 1: Registrarse o iniciar sesión en AquaSave**
 
-- **Usuario:** principiante o experto.
-- **Punto de entrada:** pantalla de inicio de sesión de la aplicación.
-- **Ruta principal con cuenta existente:** ingresar correo y contraseña, enviar el formulario y acceder a Inicio con una sesión válida.
-- **Ruta de registro:** abrir el formulario de registro, completar los datos, seleccionar el nivel de experiencia y acceder a la cuenta creada.
-- **Rutas alternativas:** corregir campos inválidos o credenciales rechazadas; ante un error de comunicación, permanecer en el acceso y permitir un nuevo intento.
-- **Resultado:** sesión de la cuenta y acceso a sus propias plantas. Si todavía no hay registros, el usuario puede iniciar el alta de su primera planta.
+El recorrido comienza en Inicio de sesión. Si el usuario ya tiene una cuenta, ingresa su correo y contraseña y accede a Inicio tras la validación. Si todavía no tiene cuenta, abre Registro, completa sus datos, elige su nivel de experiencia y confirma el formulario. Si faltan campos o las credenciales son incorrectas, la aplicación muestra un aviso y permite corregirlos.
 
-**Diagrama base de referencia del recorrido de acceso**
-
-<p align="center">
-  <img src="image/userflow-login.png" alt="User Flow de acceso: base visual para actualizar" width="1000">
-</p>
-
-La figura conserva la estructura de acceso y registro del diseño base. Los formularios deben reflejar correo, contraseña y selección de experiencia conforme al recorrido descrito arriba.
+![Flujo web y móvil de registro e inicio de sesión](image/userflow-login.png)
 
 **User Goal 2: Agregar un nuevo dispositivo IoT**
 
-- **Usuario:** principiante que requiere indicaciones o experto que incorpora otra unidad.
-- **Punto de entrada:** Mis plantas, mediante Agregar planta.
-- **Ruta principal:** seleccionar la especie, completar los datos, revisar las instrucciones de conexión y confirmar el resumen. La aplicación crea el registro asociado a la cuenta.
-- **Continuación de conexión:** preparar el kit con su identificación y configuración de red; consultar su estado cuando llegue la telemetría a través del broker y la EdgeAPI.
-- **Rutas alternativas:** corregir datos obligatorios antes de guardar; conservar la ficha sin telemetría cuando el dispositivo todavía no reporte información.
-- **Resultado:** unidad registrada e identificada. La recepción de lecturas confirma la comunicación con el equipo y se verifica de manera independiente al formulario.
+Desde Mis plantas, el usuario inicia el alta con Agregar planta. Selecciona la especie, completa los datos y la ubicación, revisa las instrucciones de conexión y confirma el registro. Si falta un dato obligatorio, puede volver al paso correspondiente. Si el dispositivo aún no envía lecturas, la planta permanece registrada y la aplicación muestra que todavía no hay datos del equipo.
 
-**Diagrama base de referencia del alta de una unidad**
-
-<p align="center">
-  <img src="image/userflow-agregar-dispositivo.png" alt="User Flow de dispositivo: referencia de diseño" width="1000">
-</p>
-
-Esta figura contiene la secuencia previa de configuración del kit. Se conserva como referencia visual; el recorrido que debe reflejar su actualización es el alta de cuatro pasos descrita arriba, con comprobación de comunicación independiente del registro.
+![Flujo web y móvil de alta y conexión del dispositivo](image/userflow-agregar-dispositivo.png)
 
 **User Goal 3: Registrar y consultar una planta**
 
-- **Usuario:** principiante que organiza sus primeras plantas o experto que consulta distintas especies.
-- **Punto de entrada:** Mis plantas y detalle de la planta.
-- **Ruta principal:** registrar o seleccionar una planta, revisar su especie y cuidados, consultar la recomendación en Inicio y, si necesita una explicación adicional, abrir el asistente y formular una pregunta sobre esa planta.
-- **Rutas alternativas:** seleccionar Otra planta cuando el catálogo no identifique la especie; consultar cuidados generales sin confundir falta de telemetría con suelo seco; recibir orientación local cuando Gemini no entregue texto utilizable.
-- **Resultado:** información de cuidado relacionada con la planta de la cuenta. La consulta no envía órdenes al actuador.
+Desde Mis plantas, el usuario registra una planta o selecciona una que ya existe. En Detalles consulta la especie y sus cuidados; desde Inicio revisa el estado y la orientación disponible. Si desea ampliar la información, abre el Asistente y realiza una consulta sobre esa planta. Si la especie no aparece en el catálogo, puede elegir Otra planta. Si no hay lecturas, puede consultar cuidados generales sin interpretar la ausencia de datos como una medición.
 
-La consulta al asistente amplía el tercer recorrido y no constituye un cuarto User Goal. La solicitud de riego se mantiene en los controles de la unidad, diferenciada de la lectura de recomendaciones.
+![Flujo web y móvil de registro y consulta de una planta](image/userflow-registrar-planta-huerto.png)
 
-**Diagrama base de referencia del registro y consulta de una planta**
+**Tablero editable:** [User Flows de AquaSave en Miro](https://miro.com/app/board/uXjVJHRMhjA=/?share_link_id=284169649022).
 
-<p align="center">
-  <img src="image/userflow-registrar-planta-huerto.png" alt="User Flow de planta: referencia de diseño" width="1000">
-</p>
-
-La figura aporta la base de registro y detalle. Su actualización incorpora la consulta de recomendación y la apertura del asistente dentro de este mismo User Goal.
 
 **Tablero editable de los flujos:** [User Flows de AquaSave en Miro](https://miro.com/app/board/uXjVJHRMhjA=/?share_link_id=284169649022).
 
@@ -3978,6 +3948,20 @@ Los workflows enlazados acreditan los procesos de compilación y publicación re
 ##### 7.2.1.8. Team Collaboration Insights during Sprint
 
 El equipo EcoDrop utilizó GitHub para registrar e integrar los cambios del informe de AquaSave. El historial del repositorio permite consultar qué cambios se realizaron, quién los registró y en qué fecha.
+
+**Colaboración en los repositorios de código**
+
+Durante el Sprint 1 se registraron cambios en los repositorios de la aplicación y de la API. En [AquaSave-Frontend](https://github.com/EcoDrop-Org/AquaSave-Frontend/commits/main/), Steven Mathew Roca Tineo incorporó la [interfaz de conversación del asistente](https://github.com/EcoDrop-Org/AquaSave-Frontend/commit/66467907). En [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend/commits/main/), incorporó los [endpoints del asistente de plantas](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/afd46c07). Ambos cambios permiten rastrear la implementación de la misma funcionalidad en la aplicación y en la API.
+
+<p align="center">
+  <img src="image/sprint1-commits-frontend.png" alt="Historial de commits de AquaSave-Frontend durante el Sprint 1" width="1000">
+</p>
+
+<p align="center">
+  <img src="image/sprint1-commits-backend.png" alt="Historial de commits de AquaSave-Backend durante el Sprint 1" width="1000">
+</p>
+
+Los cambios de Landing Page, EdgeAPI y firmware que sirvieron de base se documentan con las fechas originales de sus repositorios. Las capturas de AquaSave-Report que se presentan a continuación complementan esta evidencia con el trabajo de documentación.
 
 La primera captura muestra el resumen de actividad de GitHub Pulse: se registraron contribuciones de cinco autores y se integraron dos solicitudes de cambio.
 
