@@ -29,7 +29,7 @@
     
   <br>
   
-  <p align="center"><i>Ciclo 202620</i></p>
+  <p align="center"><i>Diciembre de 2026</i></p>
 
 <br>
 
