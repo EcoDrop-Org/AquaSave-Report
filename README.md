@@ -3085,81 +3085,99 @@ Los wireflows relacionan pantallas con los pasos de tres objetivos del usuario. 
 
 #### 6.4.3. Applications Mock-ups
 
-Los siguientes mock-ups presentan el diseño propuesto de AquaSave para web y móvil. La versión web utiliza un menú lateral para acceder a las secciones principales, mientras que la versión móvil dispone los controles de navegación en una barra inferior. Las pantallas conservan los mismos nombres y organizan la información de cada planta mediante tarjetas, etiquetas y mensajes de estado.
+Los mock-ups presentan el diseño de AquaSave para escritorio y móvil. Ambas versiones mantienen los nombres de las secciones y usan tarjetas para organizar la información de las plantas. En escritorio, la navegación se encuentra en un menú lateral; en móvil, el contenido se organiza en una sola columna y las secciones principales se abren desde una barra inferior.
 
 **Mock-ups de la aplicación web**
 
 **Inicio de sesión**
 
-La pantalla de acceso presenta los campos **Nombre de usuario** y **Contraseña**, un control para mostrar u ocultar la clave y el botón **Iniciar sesión**. El enlace **Regístrate** lleva al formulario de creación de cuenta.
+El formulario reúne los campos **Nombre de usuario** y **Contraseña**, un control para mostrar u ocultar la clave y el botón **Iniciar sesión**. El enlace **Regístrate** lleva a la creación de cuenta.
 
 <p align="center">
-  <img src="image/08_Iniciar_sesion.png" alt="Formulario de inicio de sesión de AquaSave" width="1000">
+  <img src="image/web-inicio-sesion.png" alt="Formulario web con usuario y contraseña" width="1000">
 </p>
 
 **Registro**
 
-El formulario solicita nombre completo, correo electrónico, contraseña y confirmación. La elección entre **Principiante** y **Experto** incluye una breve explicación de cada opción para orientar al usuario antes de registrarse.
+El formulario solicita nombre completo, correo, contraseña y confirmación. Las opciones **Principiante** y **Experto** incluyen una breve explicación para ayudar a elegir el perfil.
 
 <p align="center">
-  <img src="image/07_Registro.png" alt="Formulario de registro con elección entre Principiante y Experto" width="1000">
+  <img src="image/web-registro.png" alt="Formulario web de registro con perfiles Principiante y Experto" width="1000">
 </p>
 
 **Inicio**
 
-La vista **Inicio** reúne el estado de la planta activa, su ubicación, el rango de humedad ideal y los controles de riego automático y manual. En la captura, **Albahaca de prueba** está sin conexión: la aplicación indica que todavía no recibe lecturas y señala que los datos del clima son estimados.
+La pantalla reúne el estado de la planta activa, su ubicación, el rango ideal de humedad y los controles de riego. El ejemplo muestra una planta sin conexión: la pantalla indica que aún no se reciben lecturas y que la información del clima es estimada.
 
 <p align="center">
-  <img src="image/06_Inicio.png" alt="Inicio de AquaSave con Albahaca de prueba y dispositivo sin conexión" width="1000">
+  <img src="image/web-inicio.png" alt="Diseño web de Inicio para una planta con dispositivo sin conexión" width="1000">
 </p>
 
 **Mis plantas**
 
-La vista **Mis plantas** organiza las plantas registradas en tarjetas. La tarjeta muestra nombre, especie, ubicación y estado del dispositivo. Desde aquí se puede acceder al detalle de la planta o iniciar un nuevo registro con **Agregar planta**.
+La vista muestra las plantas registradas en tarjetas con su identificación y el estado del dispositivo. Desde el listado se puede abrir la ficha o iniciar el registro con **Agregar planta**.
 
 <p align="center">
-  <img src="image/05_Mis_plantas.png" alt="Listado Mis plantas con la tarjeta de Albahaca de prueba" width="1000">
+  <img src="image/web-mis-plantas.png" alt="Diseño web de Mis plantas con una planta registrada" width="1000">
 </p>
 
 **Detalles de la planta**
 
-El detalle se abre sobre el listado y reúne la ficha de la especie, su rango de humedad ideal, la exposición a la luz y el tipo de planta. También muestra la opción de vincular el dispositivo de riego, de modo que el usuario puede consultar la información de la especie antes de recibir lecturas del kit.
+La ficha se abre sobre el listado y reúne información de la especie, como el rango de humedad y la exposición recomendada a la luz. También incluye el código para vincular el dispositivo de riego.
 
 <p align="center">
-  <img src="image/04_Detalles_de_la_planta.png" alt="Ventana de detalles de Albahaca de prueba" width="1000">
+  <img src="image/web-detalles-planta.png" alt="Diseño web de la ficha de una planta y sus cuidados" width="1000">
 </p>
 
 **Asistente AquaSave**
 
-El asistente presenta un saludo y una tarjeta para seleccionar **Albahaca de prueba** como contexto. El campo inferior permite escribir una consulta sobre su cuidado. La captura muestra el punto de partida de la conversación.
+El asistente presenta un saludo y permite seleccionar la planta sobre la que se quiere consultar. En el campo inferior, el usuario puede escribir una pregunta sobre su cuidado.
 
 <p align="center">
-  <img src="image/01_Asistente_AquaSave.png" alt="Pantalla inicial del asistente con Albahaca de prueba disponible para seleccionar" width="1000">
+  <img src="image/web-asistente.png" alt="Diseño web del Asistente AquaSave con selección de planta" width="1000">
 </p>
 
 **Análisis**
 
-El panel resume el agua usada y los riegos de los últimos 30 días, además del promedio diario de consumo y la duración promedio por riego. En la cuenta de prueba se muestra **Recolectando historial**: todavía no hay suficientes registros para presentar una tendencia de humedad o un diagnóstico de retención del sustrato.
+El panel muestra indicadores de consumo de agua, cantidad de riegos y duración. El estado **Recolectando historial** indica que todavía no hay registros suficientes para mostrar tendencias.
 
 <p align="center">
-  <img src="image/02_Analisis.png" alt="Panel de análisis en estado Recolectando historial" width="1000">
+  <img src="image/web-analisis.png" alt="Diseño web de Análisis en estado Recolectando historial" width="1000">
 </p>
 
 **Perfil**
 
-La vista separa los datos personales del cambio de contraseña. El usuario puede actualizar su nombre; el correo y el nivel de experiencia se muestran como datos de solo lectura. El formulario de contraseña solicita la clave actual, la nueva clave y su confirmación.
+La vista separa la información personal del formulario de cambio de contraseña. El nombre se puede actualizar; el correo y el tipo de usuario se muestran como datos de solo lectura.
 
 <p align="center">
-  <img src="image/03_Perfil.png" alt="Perfil de AquaSave con datos personales y formulario de cambio de contraseña" width="1000">
+  <img src="image/web-perfil.png" alt="Diseño web de Perfil con datos personales y cambio de contraseña" width="1000">
 </p>
+
+**Historial de riegos**
+
+La tabla organiza los riegos por fecha, planta, tipo, duración y volumen, junto con la humedad y la temperatura. El ejemplo muestra el estado sin registros.
+
+<p align="center">
+  <img src="image/web-historial.png" alt="Diseño web del historial de riegos sin registros" width="1000">
+</p>
+
+**Configuración**
+
+La pantalla permite ajustar las notificaciones y programar el riego automático. Cada horario se puede activar o pausar de forma individual.
+
+<p align="center">
+  <img src="image/web-configuracion.png" alt="Diseño web de configuración con notificaciones y horario de riego" width="1000">
+</p>
+
+**Fuente de los mock-ups web:** [AquaSave en Figma — página Web](https://www.figma.com/design/pZztbeAUfk1x363ScNolMg/AquaSave?node-id=0-1), sección *Mockups web • versión actual*.
 
 **Mock-ups de la aplicación móvil**
 
-La versión móvil de AquaSave organiza el contenido en una sola columna y, en las pantallas autenticadas, utiliza una barra inferior para acceder a las secciones principales. Las tarjetas, los iconos y la paleta de colores mantienen la identidad visual de la versión web.
+Las pantallas móviles adaptan el contenido al espacio disponible y conservan la paleta de colores y los iconos de la versión web. Después de iniciar sesión, el usuario puede cambiar de sección desde la barra de navegación inferior.
 
 **Inicio de sesión**
 
-El formulario reúne los campos de usuario y contraseña, un control para mostrar u ocultar la clave y el botón **Iniciar sesión**. El enlace **Regístrate** permite ir a la creación de cuenta.
+El formulario reúne los campos de usuario y contraseña, un control para mostrar u ocultar la clave y el botón **Iniciar sesión**. El enlace **Regístrate** lleva al formulario de creación de cuenta. La imagen muestra la pantalla en tema oscuro.
 
 <p align="center">
   <img src="image/movil-inicio-sesion.png" alt="Mock-up móvil del inicio de sesión de AquaSave en tema oscuro" width="200">
@@ -3167,7 +3185,7 @@ El formulario reúne los campos de usuario y contraseña, un control para mostra
 
 **Asistente AquaSave**
 
-La pantalla permite elegir una planta y hacer una consulta desde el campo inferior. En el ejemplo, el usuario selecciona su albahaca y el asistente explica cómo se compara la humedad mostrada con el rango recomendado.
+La pantalla permite elegir una planta y escribir una consulta en el campo inferior. En el ejemplo, el usuario selecciona su albahaca y el asistente explica cómo se compara la humedad del ejemplo con el rango recomendado.
 
 <p align="center">
   <img src="image/movil-asistente.png" alt="Mock-up móvil del asistente con una consulta sobre la humedad de una albahaca" width="200">
@@ -3175,7 +3193,7 @@ La pantalla permite elegir una planta y hacer una consulta desde el campo inferi
 
 **Historial de riegos**
 
-La vista reúne los ciclos de riego y presenta cada registro con su fecha, hora y planta asociada. El historial está diseñado para consultar la duración de los ciclos y el volumen de agua utilizado.
+La vista reúne los ciclos de riego y muestra la fecha, la hora y la planta asociada a cada registro. El historial permite consultar también la duración de los ciclos y el volumen de agua utilizado.
 
 <p align="center">
   <img src="image/movil-historial.png" alt="Mock-up móvil del historial de riegos con fechas, horas y plantas asociadas" width="200">
@@ -3183,7 +3201,7 @@ La vista reúne los ciclos de riego y presenta cada registro con su fecha, hora 
 
 **Perfil**
 
-La pantalla separa los datos personales del cambio de contraseña. El nombre se puede editar, mientras que el correo y el tipo de usuario se muestran como datos de solo lectura.
+La pantalla separa los datos personales del formulario de cambio de contraseña. El nombre se puede editar, mientras que el correo y el tipo de usuario son de solo lectura.
 
 <p align="center">
   <img src="image/movil-perfil.png" alt="Mock-up móvil del perfil con datos personales y formulario de cambio de contraseña" width="200">
@@ -3191,13 +3209,13 @@ La pantalla separa los datos personales del cambio de contraseña. El nombre se 
 
 **Configuración**
 
-La vista reúne las preferencias de notificaciones y la programación del riego automático. El ejemplo muestra un horario a las **06:30** y un interruptor para activar o pausar esa programación antes de guardar los cambios.
+La pantalla reúne las preferencias de notificaciones y la programación del riego automático. El ejemplo muestra un horario a las **06:30** y un interruptor para activarlo o pausarlo antes de guardar los cambios.
 
 <p align="center">
   <img src="image/movil-configuracion.png" alt="Mock-up móvil de configuración de notificaciones y programación del riego" width="200">
 </p>
 
-**Archivo editable:** [Diseño de AquaSave en Figma](https://www.figma.com/design/pZztbeAUfk1x363ScNolMg/AquaSave?node-id=0-1).
+**Archivo de diseño móvil:** [AquaSave en Figma](https://www.figma.com/design/pZztbeAUfk1x363ScNolMg/AquaSave?node-id=0-1). En el panel izquierdo, consulta las páginas **Movil A** y **Movil B**.
 
 
 #### 6.4.4. Applications User Flow Diagrams
