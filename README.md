@@ -4451,34 +4451,49 @@ AquaSave mantiene la landing en GitHub Pages, el cliente web en Firebase Hosting
 
 ##### 7.2.2.8. Team Collaboration Insights during Sprint
 
-La incorporación de las funciones se puede seguir entre los repositorios. Por ejemplo, el catálogo de planes se implementó en el backend y el cliente añadió la pantalla que lo consulta. En el caso de la selección de plantas, el backend entrega candidatos con foto y el cliente permite elegir uno antes de continuar el registro.
+Durante el Sprint 2, el equipo EcoDrop integró nuevas funciones, automatizó pruebas de aceptación y actualizó las evidencias del informe final. El catálogo de planes es un ejemplo del trabajo entre repositorios: el backend publicó el catálogo y las operaciones de suscripción, mientras que el frontend incorporó la pantalla desde la que el usuario consulta los planes.
 
-Entre el 23 de noviembre y el 4 de diciembre de 2026, el equipo registró 37 commits sin contar fusiones: 13 en AquaSave-Backend, 12 en AquaSave-Frontend y 12 en AquaSave-Report. Los repositorios de LandingPage, EdgeAPI y Device no registraron commits en las ramas consultadas durante ese periodo.
+**Actividad en los repositorios**
 
-| Repositorio | Rama y corte | Commits sin fusiones | Autoría observable |
-| --- | --- | --- | --- |
-| [AquaSave-Frontend](https://github.com/EcoDrop-Org/AquaSave-Frontend/commits/main/) | main · [`764358d`](https://github.com/EcoDrop-Org/AquaSave-Frontend/commit/764358d2d5da80af68c8dcd9a759b15d08e6375c) | 12 | matthewsrt29 |
-| [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend/commits/main/) | main · [`2908a09`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/2908a09ce49fe7993d6dacc07cca1a7f236f874f) | 13 | matthewsrt29 (12), luisprr (1) |
-| [AquaSave-Report](https://github.com/EcoDrop-Org/AquaSave-Report/commits/develop/) | develop · [`a80d8da`](https://github.com/EcoDrop-Org/AquaSave-Report/commit/a80d8da27c457879a9811486f000d827fdea5bdc) | 12 | Luis Gustavo Román Pajuelo (10), Luis Piero Rodríguez Rodríguez (2) |
-| [AquaSave-LandingPage](https://github.com/EcoDrop-Org/AquaSave-LandingPage/commits/main/) | main · [`eb458b8`](https://github.com/EcoDrop-Org/AquaSave-LandingPage/commit/eb458b8b10cee78d90f69e72b0f1ef1091c7e84f) | 0 | Sin cambios en la rama para este intervalo. |
-| [AquaSave-EdgeAPI](https://github.com/EcoDrop-Org/AquaSave-EdgeAPI/commits/main/) | main · [`9741ecf`](https://github.com/EcoDrop-Org/AquaSave-EdgeAPI/commit/9741ecf6c7496f4e110fe1f1900047ecaf24cb9c) | 0 | Sin cambios en la rama para este intervalo. |
-| [AquaSave-Device](https://github.com/EcoDrop-Org/AquaSave-Device/commits/main/) | main · [`fbf584f`](https://github.com/EcoDrop-Org/AquaSave-Device/commit/fbf584f3d573f5a20bacee848de4e90a41ef8d61) | 0 | Sin cambios en la rama para este intervalo. |
+Entre el 23 de noviembre y el 4 de diciembre de 2026 se registraron 48 commits sin contar fusiones en las ramas consultadas, hasta las revisiones indicadas en la tabla.
+
+| Repositorio | Rama y revisión de corte | Commits sin fusiones |
+|---|---|---:|
+| [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend/commits/main/) | `main` · [`3ce3a14`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/3ce3a1407676f5a9333fc77fc23c9742e842557b) | 14 |
+| [AquaSave-Frontend](https://github.com/EcoDrop-Org/AquaSave-Frontend/commits/main/) | `main` · [`a520fd6`](https://github.com/EcoDrop-Org/AquaSave-Frontend/commit/a520fd6dce09d1484a49562b5b9da5b8659e90ae) | 13 |
+| [AquaSave-Report](https://github.com/EcoDrop-Org/AquaSave-Report/commits/develop/) | `develop` · [`09d9ad1`](https://github.com/EcoDrop-Org/AquaSave-Report/commit/09d9ad1fb3975d9e66d836b506ec89281486352b) | 21 |
+| AquaSave-LandingPage, AquaSave-EdgeAPI y AquaSave-Device | `main` | 0 en cada repositorio |
+| **Total** | | **48** |
+
+**Participación del equipo**
 
 | Integrante | Aporte y evidencia |
-| --- | --- |
-| Steven Mathew Roca Tineo | Implementó las reglas y vistas del incremento. Ejemplo: [`09cc4a7`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/09cc4a77bf37d2c106ebc7b30d96b34b8c13e4c8) publica los planes y [`f2e61a9`](https://github.com/EcoDrop-Org/AquaSave-Frontend/commit/f2e61a90e708c09945217df39adc34b78218d737) incorpora la pantalla que los consume. |
-| Luis Piero Rodríguez Rodríguez | Automatizó escenarios de cuenta y riego con Gherkin y Steps en [`d28a52c`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/d28a52c5f22bdb1590bbc4b2a9848f9aec5dbe47) y corrigió evidencias del informe en [`7f4cc9b`](https://github.com/EcoDrop-Org/AquaSave-Report/commit/7f4cc9bcd7cda192b50f76307fed601e9dc62a29). |
-| Luis Gustavo Román Pajuelo | Actualizó la evidencia de despliegue en [`8e9f63a`](https://github.com/EcoDrop-Org/AquaSave-Report/commit/8e9f63a0578334d6ec887e477792708d48e01337) y los recorridos documentados en [`4d3950a`](https://github.com/EcoDrop-Org/AquaSave-Report/commit/4d3950aec13f75001a1a54bc77dd328e66a41193). Son aportes de documentación. [Agregar el enlace del aporte de implementación o validación técnica del Sprint 2, si lo hubo.] |
-| Sandra Paula Luyo Correo | [Indicar el producto, la actividad concreta del Sprint 2 y su evidencia fechada: commit, PR revisado o prueba registrada.] |
-| Maylhy Olinda Gutiérrez Condo | [Indicar el producto, la actividad concreta del Sprint 2 y su evidencia fechada: commit, PR revisado o prueba registrada.] |
+|---|---|
+| Steven Mathew Roca Tineo | Incorporó el [catálogo de planes y las suscripciones en el backend](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/09cc4a77bf37d2c106ebc7b30d96b34b8c13e4c8). En el [frontend](https://github.com/EcoDrop-Org/AquaSave-Frontend/commit/f2e61a90e708c09945217df39adc34b78218d737) añadió las pantallas de planes y alertas, el acceso con Google y la recuperación de contraseña. |
+| Luis Piero Rodríguez Rodríguez | Automatizó [escenarios de cuenta y riego](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/4b071b157a5c215e0f8801b7047a4a85482e683d) con Gherkin y sus definiciones de pasos. También [corrigió evidencias de la entrega final](https://github.com/EcoDrop-Org/AquaSave-Report/commit/7f4cc9bcd7cda192b50f76307fed601e9dc62a29) en el informe. |
+| Luis Gustavo Román Pajuelo | Actualizó la [evidencia de despliegue de Render y la comprobación de EdgeAPI](https://github.com/EcoDrop-Org/AquaSave-Report/commit/8e9f63a0578334d6ec887e477792708d48e01337), documentó los recorridos de usuario e incorporó [las capturas y el video de ejecución del Sprint 2](https://github.com/EcoDrop-Org/AquaSave-Report/commit/3b1d80ae3eb3f03d75d8a06294349363efe1db68). |
+| Sandra Paula Luyo Correo | Actualizó la evidencia de los prototipos web y móvil. [Añadió los videos al informe](https://github.com/EcoDrop-Org/AquaSave-Report/commit/f94e85af7b4cd4bacb1f8060ecc8431d68f65fab) y [vinculó cada prototipo con su grabación en Microsoft Stream y su captura](https://github.com/EcoDrop-Org/AquaSave-Report/commit/90a6a3c5c32cab9afe9a1d4a49e5a7e337cbfa4e). |
+| Maylhy Olinda Gutiérrez Condo | El Sprint Backlog le asignó el seguimiento de las alertas de humedad baja, humedad excesiva y temperatura extrema, así como la consulta de alertas recientes (US20, US21, US22 y US29). Su aporte a la comunicación del proyecto queda registrado en el [video About-the-Team](https://youtu.be/_4MvsEttgLk?t=5), entre 00:00:05 y 00:02:11. |
+
+**Evidencia visual de la colaboración**
 
 <p align="center">
-  <img src="image/tf1-s2-commits-backend.png" alt="GitHub: actividad de implementación y pruebas en AquaSave-Backend durante el periodo analizado" width="1000">
+  <img src="image/backend-s2.png" alt="Selección de commits de implementación y pruebas en AquaSave-Backend durante el Sprint 2" width="1000">
 </p>
 
+*Figura. Selección de commits de implementación y pruebas del backend durante el Sprint 2.*
+
 <p align="center">
-  <img src="image/tf1-s2-commits-frontend.png" alt="GitHub: actividad del cliente web y móvil en AquaSave-Frontend durante el periodo analizado" width="1000">
+  <img src="image/frontend-s2.png" alt="Selección de commits de AquaSave-Frontend durante el Sprint 2" width="1000">
 </p>
+
+*Figura. Selección de commits del frontend durante el Sprint 2.*
+
+<p align="center">
+  <img src="image/report-s2.png" alt="Selección de commits de AquaSave-Report durante el Sprint 2" width="1000">
+</p>
+
+*Figura. Selección de commits del informe y sus evidencias durante el Sprint 2.*
 
 ### 7.3. Validation Interviews
 
