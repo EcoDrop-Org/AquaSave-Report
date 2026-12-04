@@ -4944,4 +4944,4 @@ El video se relaciona con el Student Outcome 3 porque los integrantes comunican 
 
 - Exposición entrega TB2: <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202314513_upc_edu_pe/IQD7ccMnk3sHQaCZyo78jJ_KAbY_eCJLqsPzesw37O4EEHg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=yiU3jX>
 
-- Exposición entrega TF1: <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202314513_upc_edu_pe/IQD7ccMnk3sHQaCZyo78jJ_KAbY_eCJLqsPzesw37O4EEHg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=yiU3jX>
+- Exposición entrega TF1: <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202311220_upc_edu_pe/IQANbWXe6LoURakvgQ9nZS8wAT_vpHGDM25VC6Ufdc8l-Cg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=7UmkRx>
