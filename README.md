@@ -4503,10 +4503,10 @@ Entre el 23 de noviembre y el 4 de diciembre de 2026 se registraron 48 commits s
 **Evidencia visual de la colaboración**
 
 <p align="center">
-  <img src="image/backend-sp2.png" alt="Selección de commits de implementación y pruebas en AquaSave-Backend durante el Sprint 2" width="1000">
+  <img src="image/backends-sp2.png" alt="Selección de commits de implementación y pruebas en AquaSave-Backend durante el Sprint 2" width="1000">
 </p>
 
-*Figura. Selección de commits de implementación y pruebas del backend durante el Sprint 2.*
+*Figura. Selección de commits de AquaSave-Backend durante el Sprint 2: pruebas de aceptación con Gherkin y mejoras en la selección de plantas por fotografía.*
 
 <p align="center">
   <img src="image/frontend-sp2.png" alt="Selección de commits de AquaSave-Frontend durante el Sprint 2" width="1000">
@@ -4515,10 +4515,10 @@ Entre el 23 de noviembre y el 4 de diciembre de 2026 se registraron 48 commits s
 *Figura. Selección de commits del frontend durante el Sprint 2.*
 
 <p align="center">
-  <img src="image/report-sp2.png" alt="Selección de commits de AquaSave-Report durante el Sprint 2" width="1000">
+  <img src="image/reports-sp2.png" alt="Selección de commits de AquaSave-Report durante el Sprint 2" width="1000">
 </p>
 
-*Figura. Selección de commits del informe y sus evidencias durante el Sprint 2.*
+*Figura. Selección del historial de AquaSave-Report durante el Sprint 2, hasta el commit `09d9ad1`.*
 
 ### 7.3. Validation Interviews
 
