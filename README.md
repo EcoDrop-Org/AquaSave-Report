@@ -4111,13 +4111,13 @@ Entre el 26 de octubre y el 10 de noviembre de 2026 se registraron 76 commits si
 **Evidencia visual de la colaboración**
 
 <p align="center">
-  <img src="image/backend-s1.png" alt="Selección de commits de AquaSave-Backend durante el Sprint 1" width="1000">
+  <img src="image/backend-sp1.png" alt="Selección de commits de AquaSave-Backend durante el Sprint 1" width="1000">
 </p>
 
 *Figura. Selección de commits del backend durante el Sprint 1.*
 
 <p align="center">
-  <img src="image/frontend-s1.png" alt="Selección de commits de AquaSave-Frontend durante el Sprint 1" width="1000">
+  <img src="image/frontend-sp1.png" alt="Selección de commits de AquaSave-Frontend durante el Sprint 1" width="1000">
 </p>
 
 *Figura. Selección de commits del frontend durante el Sprint 1.*
@@ -4131,7 +4131,7 @@ Las siguientes capturas complementan el historial de los repositorios de código
 *Figura. Actividad del repositorio del informe en GitHub Pulse.*
 
 <p align="center">
-  <img src="image/colaboracion_tb2_contributors.png" alt="Actividad histórica de los colaboradores de AquaSave-Report" width="1000">
+  <img src="image/report-sp1.png" alt="Actividad histórica de los colaboradores de AquaSave-Report" width="1000">
 </p>
 
 *Figura. Vista histórica de los colaboradores del repositorio del informe.*
@@ -4503,19 +4503,19 @@ Entre el 23 de noviembre y el 4 de diciembre de 2026 se registraron 48 commits s
 **Evidencia visual de la colaboración**
 
 <p align="center">
-  <img src="image/backend-s2.png" alt="Selección de commits de implementación y pruebas en AquaSave-Backend durante el Sprint 2" width="1000">
+  <img src="image/backend-sp2.png" alt="Selección de commits de implementación y pruebas en AquaSave-Backend durante el Sprint 2" width="1000">
 </p>
 
 *Figura. Selección de commits de implementación y pruebas del backend durante el Sprint 2.*
 
 <p align="center">
-  <img src="image/frontend-s2.png" alt="Selección de commits de AquaSave-Frontend durante el Sprint 2" width="1000">
+  <img src="image/frontend-sp2.png" alt="Selección de commits de AquaSave-Frontend durante el Sprint 2" width="1000">
 </p>
 
 *Figura. Selección de commits del frontend durante el Sprint 2.*
 
 <p align="center">
-  <img src="image/report-s2.png" alt="Selección de commits de AquaSave-Report durante el Sprint 2" width="1000">
+  <img src="image/report-sp2.png" alt="Selección de commits de AquaSave-Report durante el Sprint 2" width="1000">
 </p>
 
 *Figura. Selección de commits del informe y sus evidencias durante el Sprint 2.*
