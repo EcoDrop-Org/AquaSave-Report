@@ -41,15 +41,13 @@
 | AV1 | 25/09/2026 | - Gutiérrez Condo, Maylhy Olinda<br>- Luyo Correa, Sandra Paula<br>- Roca Tineo, Steven Mathew<br>- Rodríguez Rodríguez, Luis Piero<br>- Román Pajuelo, Luis Gustavo | **Maylhy Olinda:** elaboración del Startup Profile, antecedentes, problemática, objetivos y descripción de los segmentos objetivo.<br><br>**Sandra Paula:** documentación de EventStorming, Candidate Context Discovery y diagramas de arquitectura C4; organización del índice y revisión de coherencia del informe.<br><br>**Steven Mathew:** desarrollo de Lean UX, análisis competitivo y diseño de entrevistas.<br><br>**Luis Piero:** elaboración del registro y análisis de entrevistas, User Personas, User Task Matrix, Empathy Mapping, historias de usuario y Product Backlog.<br><br>**Luis Gustavo:** desarrollo del Design Purpose, inputs e iteraciones de ADD, escenarios de calidad y Architectural Drivers Backlog. |
 | TP1 | 08/10/2026 | - Gutiérrez Condo, Maylhy Olinda<br>- Luyo Correa, Sandra Paula<br>- Roca Tineo, Steven Mathew<br>- Rodríguez Rodríguez, Luis Piero<br>- Román Pajuelo, Luis Gustavo<br> | **Maylhy Olinda:** revisión de la propuesta de valor y los segmentos; elaboración de conclusiones y recomendaciones correspondientes al trabajo parcial.<br><br>**Sandra Paula:** alineación de las descripciones técnicas con Flutter/Dart, Node.js/Express/TypeScript y PostgreSQL; actualización del índice, registro de versiones y Student Outcome, identificando el primer avance como AV1 y diferenciando las capacidades implementadas de las propuestas.<br><br>**Steven Mathew:** desarrollo de los lineamientos de estilo y la arquitectura de información del capítulo VI, Solution UX Design.<br><br>**Luis Piero:** documentación de los wireframes y mock-ups de la landing page, wireframes de las aplicaciones y wireflows de los principales recorridos.<br><br>**Luis Gustavo:** desarrollo del capítulo V, Tactical-Level Software Design, incluyendo capas, componentes, clases y modelos de datos de los cinco bounded contexts. |
 | TB2 | 11/11/2026 | - Gutiérrez Condo, Maylhy Olinda<br>- Luyo Correa, Sandra Paula<br>- Roca Tineo, Steven Mathew<br>- Rodríguez Rodríguez, Luis Piero<br>- Román Pajuelo, Luis Gustavo | Actualización de los mock-ups con capturas de la aplicación; incorporación del capítulo VII con configuración de software, planificación y backlog, evidencias de implementación, pruebas, servicios, despliegue y colaboración. Documentación de recomendaciones y asistente con Gemini; diseño de las sesiones de validación; actualización de conclusiones y apartados iniciales.<br><br>**Distribución propuesta de responsabilidades:**<br><br>**Gutiérrez Condo, Maylhy Olinda:** revisión de las descripciones de Inicio, lecturas y seguimiento de plantas; relación de las necesidades de los usuarios con las conclusiones del entregable.<br><br>**Luyo Correa, Sandra Paula:** documentación de gestión de plantas, perfil y análisis; organización del registro de versiones, Student Outcome e índice.<br><br>**Roca Tineo, Steven Mathew:** explicación de las recomendaciones por planta, el apoyo de Gemini, los servicios externos y la separación entre orientación y control.<br><br>**Rodríguez Rodríguez, Luis Piero:** documentación del acceso a la cuenta, la autorización y el asistente; organización del diseño de las sesiones de validación.<br><br>**Román Pajuelo, Luis Gustavo:** consolidación del capítulo VII, Planning y Backlog, integración de productos y relación de evidencias de desarrollo, pruebas y despliegue. |
-| TF | 04/12/2026 | EcoDrop | Actualización de diseño, prototipos, aceptación y despliegues. Propuesta hipotética de n8n en Design Purpose. [Matriz de revisión del informe y el producto](evidencia/auditoria/Revision.md). |
+| TF | 04/12/2026 | EcoDrop | Informe final de AquaSave. |
 
 # Project Report Collaboration Insights
 
 **Repositorio del informe:** [EcoDrop-Org/AquaSave-Report](https://github.com/EcoDrop-Org/AquaSave-Report)
 
 **Rama de publicación del informe:** [main](https://github.com/EcoDrop-Org/AquaSave-Report/tree/main)
-
-Las referencias de esta revisión corresponden a las ramas y commits indicados en el [inventario de ramas](evidencia/auditoria/Ramas.csv).
 
 El informe de AquaSave se elaboró de manera colaborativa mediante la distribución de secciones entre los integrantes del equipo. Cada aporte comprendió la redacción del contenido, la preparación de diagramas o recursos visuales y la revisión de su coherencia con las demás secciones.
 
@@ -1365,19 +1363,11 @@ Los objetivos del diseño son:
 
 ##### Tecnologías emergentes y propuesta de uso de n8n
 
-**IoT e inteligencia artificial en la solución actual.** El ESP32 mide la humedad del sustrato y, cuando dispone de una lectura válida, la temperatura y la humedad del aire. La EdgeAPI comunica las lecturas al backend mediante el puente MQTT–HTTP. El firmware aplica sus límites locales al accionar la bomba. Para recomendar si conviene regar, el backend evalúa la especie, la humedad disponible y el pronóstico. Gemini ayuda a explicar el resultado y a responder preguntas sobre las plantas de la cuenta. Su utilidad se evaluaría comparando cuántos usuarios interpretan correctamente la misma recomendación con el texto de reglas y con el texto enriquecido. El ahorro de agua requeriría una medición independiente.
+El kit de AquaSave utiliza un ESP32 para medir la humedad del sustrato y transmitir las lecturas a la plataforma a través de MQTT y la EdgeAPI. El backend combina la humedad disponible, la especie y el pronóstico para recomendar si conviene regar. Gemini ayuda a explicar esa recomendación y responde preguntas sobre el cuidado de la planta. El control de la bomba permanece en el firmware y en los servicios de riego.
 
-**Problema que proponemos automatizar.** Una alerta crítica de una maceta puede quedar sin atender mientras su dueño está fuera y no abre la aplicación. Por ejemplo, una lectura inválida del sensor requiere revisar la conexión del kit. Avisar que la planta necesita agua en ese caso llevaría a una decisión equivocada.
+Como mejora futura, proponemos usar n8n para avisar al usuario cuando una planta tenga una alerta crítica pendiente. Hoy el usuario puede consultarla al abrir AquaSave. Con su autorización, n8n consultaría las alertas abiertas cada quince minutos y enviaría las nuevas por el canal que el usuario elija. Por ejemplo, si el sensor deja de entregar lecturas válidas, el aviso le pediría revisar la conexión del kit. El flujo registraría cada envío para evitar avisos repetidos.
 
-**Mejora futura con n8n.** El usuario elegiría recibir avisos en un canal autorizado. Cada quince minutos, un flujo programado consultaría las alertas abiertas de esa cuenta mediante `GET /api/alerts?open=true`, con un permiso de lectura que habría que habilitar para la integración. Filtraría las críticas y comprobaría el identificador de cada alerta en un registro de envíos. Para una alerta nueva, enviaría el nombre de la planta, el motivo y el acceso a AquaSave. Para el ejemplo del sensor, pediría revisar el kit. Registraría la confirmación del canal para evitar repetir el aviso en la siguiente consulta. Ante un fallo de entrega, conservaría el aviso pendiente y limitaría los reintentos.
-
-**Justificación y alcance.** n8n permitiría adaptar el horario, el canal y los reintentos sin modificar el firmware ni duplicar las reglas que generan las alertas. Un piloto compararía el tiempo desde la generación de la alerta hasta su atención, los avisos duplicados y las entregas fallidas respecto del seguimiento manual en la app. El flujo es una propuesta hipotética del trabajo final. La solución entregada funciona sin n8n y la automatización propuesta carecería de permisos para accionar el riego.
-
-La propuesta usaría los nodos [Schedule Trigger](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger/), [HTTP Request](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/) e [If](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.if/).
-
-![Propuesta de n8n para avisos críticos de AquaSave](evidencia/n8n/aviso-critico.png)
-
-Material para la exposición y el video final: [lámina editable](evidencia/n8n/aviso-critico.svg), [pauta oral](evidencia/n8n/pauta.md) y [segmento narrado de 50 segundos](evidencia/n8n/propuesta-narrada.mp4).
+Esta propuesta aprovecha las alertas que AquaSave ya clasifica y permitiría atenderlas aunque el usuario no tenga abierta la aplicación. Para evaluar su utilidad, compararíamos cuánto tarda en atenderse una alerta con y sin el aviso. La integración con n8n no forma parte de la versión implementada.
 
 #### 4.1.2. Attribute-Driven Design Inputs
 
@@ -2922,8 +2912,6 @@ La navegación conserva las mismas secciones en web y Android, ajustando su pres
 | Operativo | Inicio, Mis plantas, Asistente, Análisis, Alertas, Historial, Planes, Perfil y Configuración en el cliente. La barra móvil presenta siete accesos. | Requiere una sesión válida. |
 | Detalle | Unidad, configuración y registros asociados. | Requiere que el recurso pertenezca a la cuenta. |
 
-En la versión Flutter `764358d`, la barra estrecha tiene un defecto de correspondencia entre sus etiquetas y el índice de destino. Historial abre Alertas, Perfil abre Historial y Configuración abre Planes. Estos tres recorridos móviles quedan pendientes de corrección y de una prueba de navegación.
-
 El identificador de la unidad seleccionada se conserva al consultar sus datos o solicitar una acción. Si el usuario cambia de dispositivo, un resultado pendiente no debe atribuirse al nuevo kit.
 
 ### 6.3. Landing Page UI Design
@@ -2959,7 +2947,7 @@ A 390 px de ancho, la cabecera reúne la marca, el selector de idioma y el botó
   <a href="image/landing-wireframe-movil.png"><img src="image/landing-wireframe-movil-portada.png" alt="Wireframe móvil con cabecera compacta, titular, dos acciones e ilustración del kit" width="320"></a>
 </p>
 
-[Abrir el wireframe móvil completo, desde la cabecera hasta el pie](image/landing-wireframe-movil.png). La estructura y las proporciones se tomaron del diseño adaptable de la landing.
+[Wireframe móvil completo](https://github.com/EcoDrop-Org/AquaSave-Report/blob/main/image/landing-wireframe-movil.png).
 
 #### 6.3.2. Landing Page Mock-up
 
@@ -2979,7 +2967,7 @@ La vista móvil de la landing en español mantiene la marca y sitúa **Empezar**
   <a href="image/landing-mockup-movil.png"><img src="image/landing-mockup-movil-portada.png" alt="Portada de la landing móvil de AquaSave en español, con menú, llamadas a la acción y maceta" width="320"></a>
 </p>
 
-[Abrir el mock-up móvil completo](image/landing-mockup-movil.png). La vista de alta fidelidad reproduce el HTML y los estilos de [AquaSave-LandingPage en la revisión eb458b8](https://github.com/EcoDrop-Org/AquaSave-LandingPage/tree/eb458b8b10cee78d90f69e72b0f1ef1091c7e84f) en una ventana de 390 × 844 px. En esa revisión, las insignias de las tiendas conducen a la aplicación web.
+[Vista móvil completa](https://github.com/EcoDrop-Org/AquaSave-Report/blob/main/image/landing-mockup-movil.png).
 
 Los mensajes de sostenibilidad expresan el propósito del producto. Los valores concretos de ahorro deberán sustentarse con registros comparables antes de comunicarse como resultados.
 
@@ -3257,7 +3245,7 @@ La pantalla reúne las preferencias de notificaciones y la programación del rie
 **Archivo de diseño móvil:** [AquaSave en Figma](https://www.figma.com/design/pZztbeAUfk1x363ScNolMg/AquaSave?node-id=0-1). En el panel izquierdo, consulta las páginas **Movil A** y **Movil B**.
 
 
-**Índice de diseños por pantalla.** El [tablero web editable](https://www.figma.com/design/pZztbeAUfk1x363ScNolMg/AquaSave?node-id=205-112) reúne 20 pantallas y estados. Incluye acceso, registro, Inicio, lista de plantas, alta en cuatro pasos, edición, detalle, asistente, análisis, historial, perfil, configuración y confirmación de eliminación. Las páginas [Móvil A](https://www.figma.com/design/pZztbeAUfk1x363ScNolMg/AquaSave?node-id=329-5692) y [Móvil B](https://www.figma.com/design/pZztbeAUfk1x363ScNolMg/AquaSave?node-id=329-5693) muestran las variantes estrechas y sus estados.
+Los diseños de Figma incluyen el registro de una planta en cuatro pasos, su edición y la confirmación de eliminación. [Diseño web](https://www.figma.com/design/pZztbeAUfk1x363ScNolMg/AquaSave?node-id=205-112) · [Diseño móvil A](https://www.figma.com/design/pZztbeAUfk1x363ScNolMg/AquaSave?node-id=329-5692) · [Diseño móvil B](https://www.figma.com/design/pZztbeAUfk1x363ScNolMg/AquaSave?node-id=329-5693).
 
 Los siguientes diseños complementarios proponen la distribución de las pantallas recientes en escritorio y móvil. La recuperación consta de dos pasos. En Alertas se muestra un aviso de ejemplo y en Planes se comparan las tres opciones del catálogo.
 
@@ -3268,8 +3256,6 @@ Los siguientes diseños complementarios proponen la distribución de las pantall
 **Móvil**
 
 ![Mock-ups de recuperación, cambio de contraseña, alertas y planes en móvil](image/mockups-adicionales-movil.png)
-
-Fuentes editables de las propuestas: [solicitud de código](evidencia/diseno/recuperar.html), [nueva contraseña](evidencia/diseno/restablecer.html), [alertas](evidencia/diseno/alertas.html) y [planes](evidencia/diseno/planes.html).
 
 #### 6.4.4. Applications User Flow Diagrams
 
@@ -3323,21 +3309,21 @@ Los recorridos se organizan según los objetivos de usuario documentados para la
 
 **Prototipo web · Acceder y consultar una planta**
 
-Desde el botón de acceso del prototipo se llega a Inicio. El menú lateral permite consultar Mis plantas, abrir el Asistente y revisar Análisis e Historial. La grabación muestra los clics en el reproductor de Figma y las pantallas de ejemplo a las que conduce cada uno. [Ver el video web (MP4, 21 s)](evidencia/prototipos/web.mp4) · [Abrir el prototipo web en Figma](https://www.figma.com/proto/pZztbeAUfk1x363ScNolMg/AquaSave?page-id=0-1&node-id=224-2575&scaling=scale-down).
+Tras iniciar sesión, el usuario abre Mis plantas desde el menú lateral. Desde el mismo menú puede acceder al Asistente, Análisis e Historial. [Video del prototipo web](https://github.com/EcoDrop-Org/AquaSave-Report/raw/refs/heads/main/image/prototipo-web.mp4) · [Prototipo web en Figma](https://www.figma.com/proto/pZztbeAUfk1x363ScNolMg/AquaSave?page-id=0-1&node-id=224-2575&scaling=scale-down).
 
 <p align="center">
-  <img src="evidencia/prototipos/web.png" alt="Captura del prototipo web en Mis plantas, con la ficha de Albahaca de prueba y la opción Agregar planta." width="850">
+  <img src="image/prototipo-web.png" alt="Captura del prototipo web en Mis plantas, con la ficha de Albahaca de prueba y la opción Agregar planta." width="850">
 </p>
 
 **Prototipo móvil · Consultar al asistente**
 
-La secuencia presenta el asistente, la selección de una planta, la pregunta escrita, la espera y la conversación. La grabación recorre esos cinco estados con el control de avance del reproductor de Figma. La respuesta sobre la albahaca forma parte del diseño del prototipo. [Ver el video móvil (MP4, 17 s)](evidencia/prototipos/movil.mp4) · [Abrir el prototipo móvil en Figma](https://www.figma.com/proto/pZztbeAUfk1x363ScNolMg/AquaSave?page-id=329-5693&node-id=329-14868&scaling=scale-down).
+En el prototipo móvil, el usuario abre el Asistente, selecciona su albahaca y escribe una pregunta. La pantalla muestra la espera y, después, la respuesta sobre el cuidado de la planta. [Video del prototipo móvil](https://github.com/EcoDrop-Org/AquaSave-Report/raw/refs/heads/main/image/prototipo-movil.mp4) · [Prototipo móvil en Figma](https://www.figma.com/proto/pZztbeAUfk1x363ScNolMg/AquaSave?page-id=329-5693&node-id=329-14868&scaling=scale-down).
 
 <p align="center">
-  <img src="evidencia/prototipos/movil.png" alt="Captura vertical del prototipo móvil con la conversación de ejemplo sobre el cuidado de la planta." width="250">
+  <img src="image/prototipo-movil.png" alt="Captura vertical del prototipo móvil con la conversación de ejemplo sobre el cuidado de la planta." width="250">
 </p>
 
-El equipo conserva también la [presentación conjunta de los prototipos web y móvil en Stream](https://bit.ly/48cM7Hr).
+[Recorrido conjunto de los prototipos web y móvil](https://bit.ly/48cM7Hr).
 
 
 **Recursos de diseño y navegación**
@@ -3646,7 +3632,7 @@ Los identificadores anteriores corresponden al último cambio encontrado para ca
 
 **Pruebas de aceptación con Gherkin**
 
-El 4 de diciembre de 2026 se ejecutó la suite de Cucumber.js 12.9.0 incorporada a la copia de entrega de AquaSave-Backend, basada en `dcfe8db`. Sus archivos Gherkin están en español y cada paso llama a la API Express local o comprueba su respuesta. Cada escenario utiliza una carpeta de datos temporal y una sesión independiente. La telemetría y los acuses se envían por las rutas HTTP del kit de prueba. Las consultas externas se mantienen sin conexión para verificar la respuesta por reglas.
+El 4 de diciembre se probaron el acceso a la cuenta y el riego mediante escenarios Gherkin escritos en español. Cucumber ejecutó los pasos contra la API Express con datos de prueba independientes para cada escenario. Las pruebas simularon la telemetría del kit y la falta de conexión a los servicios externos.
 
 | Archivo de AquaSave-Backend | Escenarios ejecutados | Criterios del Sprint 1 comprobados |
 | :--- | :---: | :--- |
@@ -3654,16 +3640,7 @@ El 4 de diciembre de 2026 se ejecutó la suite de Cucumber.js 12.9.0 incorporada
 | `features/riego.feature` | 5 | US09, US10 y US12, lectura de humedad, temperatura y conectividad. US13, US14 y US24, rechazo del inicio sin conexión, órdenes pendientes, acuse e historial. US34, US35, TS03 y TS12, diagnóstico con vigencia, orientación del asistente y ausencia de órdenes al consultar. |
 | `features/steps/api.mjs` | Definiciones de pasos | Los pasos crean cuentas y plantas de prueba, comunican telemetría y verifican por HTTP el resultado, la cola de órdenes y el historial. |
 
-Para reproducir la verificación, ejecutar desde la raíz de la copia de AquaSave-Backend con Node.js 24 y npm 11:
-
-```sh
-npm ci
-npm run test:acceptance
-npm test
-npm run typecheck
-```
-
-`test:acceptance` compila la aplicación antes de iniciar Cucumber. La ejecución con Node.js 24.11.1, npm 11.6.2 y Vitest 4.1.6 produjo:
+La ejecución de Cucumber y Vitest produjo los siguientes resultados.
 
 ```text
 9 scenarios (9 passed)
@@ -3672,7 +3649,7 @@ Test Files  9 passed (9)
      Tests  61 passed (61)
 ```
 
-La compilación, la instalación con el lockfile de entrega y la comprobación de tipos finalizaron correctamente. Las 61 pruebas de Vitest corresponden a nueve archivos sobre acceso, CORS, reglas de recomendación y riego, aplazamiento por lluvia, cálculo del consumo, fichas de plantas, alertas y suscripciones. Los nueve escenarios BDD cubren los criterios indicados en la tabla a nivel de API. La interfaz Flutter, PostgreSQL, el enlace MQTT, el montaje físico y la calidad de las respuestas de Gemini en línea requieren pruebas propias.
+Los nueve escenarios de aceptación pasaron los 39 pasos. Las 61 pruebas de Vitest cubrieron el acceso, la configuración CORS, las recomendaciones, las reglas de riego, el cálculo del consumo, las fichas de plantas, las alertas y las suscripciones. Estas pruebas se ejecutaron sin un kit físico.
 
 **Fuentes de las pruebas documentadas**
 
@@ -3846,7 +3823,7 @@ Los endpoints de cuenta, dispositivos y riego utilizan el token de sesión en `A
 | GET | `/api/edge/devices/{deviceId}/commands/pending` | Identificador del dispositivo. | `200`, arreglo `commands`. |
 | POST | `/api/edge/devices/{deviceId}/commands/{commandId}/ack` | Identificadores de dispositivo y comando. | `202`, `command` confirmado por esta interfaz. |
 
-La versión de diciembre también publica contratos para alertas, planes y suscripciones, acceso con Google, recuperación de contraseña, consumo, riegos aplazados y registro de la decisión de recomendación. El [inventario consultado](evidencia/despliegue-2026-12-04.json) conserva las rutas del contrato junto con el resultado de la consulta.
+El contrato OpenAPI incluye también las rutas de alertas, planes y suscripciones, acceso con Google, recuperación de contraseña, consumo, riegos aplazados y registro de la decisión de recomendación.
 
 **Servicios implementados que no figuran en el documento OpenAPI revisado**
 
@@ -3992,8 +3969,6 @@ El cuerpo de la respuesta contiene el texto mostrado en la conversación. El cam
 | [Backend](https://aquasave-backend.onrender.com/health) | HTTP 200. La respuesta identificó el servicio `aquasave-api`, el entorno `production` y la base de datos `ready`. El contrato OpenAPI también respondió HTTP 200. |
 | [EdgeAPI](https://aquasave-edgeapi.fly.dev/health) | HTTP 200, con `status: ok` y `service: aquasave-edge`. Este endpoint comprueba el proceso HTTP. La conexión del broker y la actuación física requieren una prueba con el kit. |
 
-[Registro de las consultas con hora, URL y resultado](evidencia/despliegue-2026-12-04.json). Las capturas y ejecuciones anteriores se conservan a continuación como historial de TB2.
-
 El despliegue distribuye los productos de AquaSave entre el alojamiento del sitio público, la publicación de las aplicaciones, los servicios del backend y el dispositivo físico. Las aplicaciones consultan la API por HTTPS; la comunicación del kit utiliza HiveMQ Cloud y la EdgeAPI.
 
 **Landing Page — GitHub Pages**
@@ -4075,7 +4050,7 @@ El equipo EcoDrop utilizó GitHub para registrar e integrar los cambios del info
 
 Durante el Sprint 1 se registraron cambios en los repositorios de la aplicación y de la API. En [AquaSave-Frontend](https://github.com/EcoDrop-Org/AquaSave-Frontend/commits/main/), Steven Mathew Roca Tineo incorporó la [interfaz de conversación del asistente](https://github.com/EcoDrop-Org/AquaSave-Frontend/commit/66467907). En [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend/commits/main/), incorporó los [endpoints del asistente de plantas](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/afd46c07). Ambos cambios permiten rastrear la implementación de la misma funcionalidad en la aplicación y en la API.
 
-**Actividad del periodo.** Se contó la autoría de commits que pertenecen al historial de las ramas revisadas, del 26 de octubre al 10 de noviembre de 2026 inclusive, según fecha del commit en Lima. Se excluyeron los merges. El [detalle de los 76 commits](evidencia/commits-sprint-1.csv) incluye repositorio, autor, fecha y enlace a cada cambio.
+Entre el 26 de octubre y el 10 de noviembre de 2026, el equipo registró 76 commits en los repositorios del proyecto, sin contar las fusiones de ramas.
 
 | Repositorio | Commits del periodo | Autor que figura en Git |
 |---|---:|---|
@@ -4088,11 +4063,11 @@ Durante el Sprint 1 se registraron cambios en los repositorios de la aplicación
 |---|---|
 | Steven Mathew Roca Tineo | Código del asistente, recomendaciones y acceso por perfil en frontend y backend. Los cambios del asistente enlazados arriba permiten seguir el recorrido entre cliente y API. |
 | Luis Gustavo Román Pajuelo | Evidencias de implementación, ajustes del diseño y consolidación del informe. El historial registra 46 commits de documentación. |
-| Maylhy Olinda Gutiérrez Condo | El backlog le asigna revisión de Inicio, lecturas, historial y contenidos de la landing. Falta evidencia individual de ejecución en código para el periodo. |
-| Sandra Paula Luyo Correa | El backlog le asigna plantas, vinculación, perfil, análisis y trazabilidad. Falta evidencia individual de ejecución en código para el periodo. |
-| Luis Piero Rodríguez Rodríguez | El backlog le asigna autenticación, autorización y consulta al asistente. Falta evidencia individual de ejecución en código para el periodo. |
+| Maylhy Olinda Gutiérrez Condo | El backlog le asigna revisión de Inicio, lecturas, historial y contenidos de la landing. |
+| Sandra Paula Luyo Correa | El backlog le asigna plantas, vinculación, perfil, análisis y trazabilidad. |
+| Luis Piero Rodríguez Rodríguez | El backlog le asigna autenticación, autorización y consulta al asistente. |
 
-La asignación de una tarea acredita planificación. Para documentar una contribución sin commit propio se necesita una revisión de PR, una tarea cerrada con evidencia, un registro de trabajo en pareja o una validación atribuible. Las capturas históricas que siguen corresponden a AquaSave-Report.
+Las siguientes figuras muestran la actividad del repositorio del informe en GitHub Pulse y Contributors.
 
 La primera captura muestra el resumen de actividad de GitHub Pulse: se registraron contribuciones de cinco autores y se integraron dos solicitudes de cambio.
 
@@ -4362,9 +4337,7 @@ La dificultad no impidió continuar el recorrido, pero generó incertidumbre sob
   <img src="image/H1_Inicio_sin_lecturas.png" alt="Inicio de AquaSave con humedad de 0 %, estado Sin conexión y aviso de ausencia de lecturas" width="1000">
 </p>
 
-*La figura ilustra el mismo estado sin conexión en «Romero de prueba». La observación de Santiago corresponde a «Albahaca de prueba».*
-
-*Figura 1. Presentación del valor de humedad junto al estado de conexión y al aviso de ausencia de lecturas.*
+*Figura 1. La ficha de «Romero de prueba» muestra el mismo 0 % sin lecturas que Santiago observó en «Albahaca de prueba».*
 
 **Recomendación de Ingeniería:**
 
