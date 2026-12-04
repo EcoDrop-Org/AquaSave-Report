@@ -4873,6 +4873,8 @@ El material audiovisual disponible se incluye como presentación general del pro
 
 6. Los registros de eventos y consumo permiten hacer seguimiento al uso del agua, pero todavía no demuestran un ahorro frente a una línea base. Para estimarlo, se requiere comparar catorce días de referencia con catorce días de uso bajo condiciones y métodos de medición comparables.
 
+7. Al contrastar las hipótesis de Lean UX con las seis entrevistas, encontramos indicios sobre la utilidad del historial (H02) y de las recomendaciones (H03), aunque las sesiones no permiten confirmar que se alcanzaron sus criterios de éxito. Como las entrevistas se realizaron sin un kit conectado, no se comprobó si los principiantes podían vincularlo sin ayuda (H01). Tampoco se completaron las pruebas de desconexión previstas (H04), la comparación entre explicaciones fijas y asistidas por IA (H05), ni los dos periodos de catorce días necesarios para evaluar el ahorro de agua (H06).
+
 **Recomendaciones:**
 
 - Mejorar la selección de especies, mostrar «Sin lecturas» cuando no haya datos del sensor y hacer más concretas las indicaciones del asistente. En la siguiente ronda, probar estos cambios con ambos segmentos y registrar qué tareas completan sin ayuda.
