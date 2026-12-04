@@ -3336,6 +3336,11 @@ En el prototipo móvil, el usuario abre el Asistente, selecciona su albahaca y e
 
 [Recorrido conjunto de los prototipos web y móvil](https://bit.ly/48cM7Hr).
 
+**Videos de los prototipos en Microsoft Stream**
+
+- [Video del prototipo 1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202314513_upc_edu_pe/IQDETu_mvdzwRq24T4Altxk9AUj2mcmjIAcsO1d6SfhUxUo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=PdE6Va)
+- [Video del prototipo 2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202314513_upc_edu_pe/IQB2Bv3P8ReWS4hB7Z8c09z6AY-X1WtBPfLeByYr99JO0Lg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=D9DhcV)
+
 
 **Recursos de diseño y navegación**
 
