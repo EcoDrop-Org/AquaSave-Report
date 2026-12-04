@@ -4334,31 +4334,43 @@ El recorrido comienza en la pantalla de acceso y continúa con una cuenta de pru
   <img src="image/tf1-s2-acceso.png" alt="Acceso a AquaSave con Google y opción de recuperar la contraseña" width="1000">
 </p>
 
+<p align="center">
+  <img src="image/recuperar-contra.png" alt="Acceso a AquaSave con Google y opción de recuperar la contraseña" width="1000">
+</p>
+
 **Alta de una planta.** Desde Mis plantas se puede elegir «Otra planta», escribir un nombre y seleccionar la fotografía más cercana. El resultado es una sugerencia para que el usuario elija; no es identificación automática a partir de una foto tomada por el usuario.
 
 <p align="center">
-  <img src="image/tf1-s2-foto.png" alt="Selección de candidatos con fotos al agregar otra planta" width="1000">
+  <img src="image/seleccionarplantas.png" alt="Selección de candidatos con fotos al agregar otra planta" width="1000">
+</p>
+
+<p align="center">
+  <img src="image/verplantas.png" alt="Selección de candidatos con fotos al agregar otra planta" width="1000">
 </p>
 
 **Alertas.** La vista presenta los avisos de la cuenta y permite distinguir los pendientes. Si no hay alertas, muestra el estado vacío; ese resultado por sí solo no demuestra que se haya recibido telemetría.
 
 <p align="center">
-  <img src="image/tf1-s2-alertas.png" alt="Alertas recientes de la cuenta de prueba y filtro de pendientes" width="1000">
+  <img src="image/alertas-aquasave.png" alt="Alertas recientes de la cuenta de prueba y filtro de pendientes" width="1000">
 </p>
 
 **Análisis.** La vista diferencia el consumo estimado de la falta de datos y contrasta el periodo con el anterior cuando hay historial suficiente. El usuario también puede consultar los motivos de los ciclos omitidos.
 
 <p align="center">
-  <img src="image/tf1-s2-consumo.png" alt="Análisis del consumo de una planta y disponibilidad de la comparación" width="1000">
+  <img src="image/analisis-aquasave.png" alt="Análisis del consumo de una planta y disponibilidad de la comparación" width="1000">
 </p>
 
 **Planes.** El catálogo permite comparar Gratuito, Cuidado y Huerto. El cambio de plan modifica la suscripción académica de la cuenta; no realiza cobros.
 
 <p align="center">
-  <img src="image/tf1-s2-planes.png" alt="Catálogo de planes con precios, vigencias y prestaciones en la aplicación" width="1000">
+  <img src="image/planes-aquasave.png" alt="Catálogo de planes con precios, vigencias y prestaciones en la aplicación" width="1000">
 </p>
 
-**Video de ejecución del Sprint 2:** [Pegar aquí el enlace al recorrido de la versión final, con acceso habilitado para el docente.]
+**Video de ejecución del Sprint 2**
+
+El video muestra un recorrido por AquaSave y presenta las principales funcionalidades incorporadas o mejoradas durante el Sprint 2.
+
+- **Microsoft Stream:** [Ver video de ejecución del Sprint 2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202311361_upc_edu_pe/IQD16ri35OnXQLKSb4XcVbpmAdxCrQnf_n0MHiylaSBClrU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MsRHfZ)
 
 ##### 7.2.2.6. Services Documentation Evidence for Sprint Review
 
