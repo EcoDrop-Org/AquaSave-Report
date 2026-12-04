@@ -4186,7 +4186,7 @@ El Sprint Backlog reúne las historias seleccionadas para completar AquaSave en 
 **Tablero de trabajo:** [AquaSave en Trello](https://trello.com/b/tQbBo5rs).
 
 <p align="center">
-  <img src="image/tf1-s2-backlog.png" alt="Tablero de AquaSave con las historias y tareas del Sprint 2" width="1000">
+  <img src="image/tf1-s2-backlogs.png" alt="Tablero de AquaSave con las historias y tareas del Sprint 2" width="1000">
 </p>
 
 **User Stories y Work Items / Tasks**
