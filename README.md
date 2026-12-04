@@ -4059,45 +4059,57 @@ Los workflows enlazados acreditan los procesos de compilación y publicación re
 
 ##### 7.2.1.8. Team Collaboration Insights during Sprint
 
-El equipo EcoDrop utilizó GitHub para registrar e integrar los cambios del informe de AquaSave. El historial del repositorio permite consultar qué cambios se realizaron, quién los registró y en qué fecha.
+Durante el Sprint 1, el equipo EcoDrop trabajó en la primera versión de AquaSave. El asistente de plantas muestra cómo se integró el trabajo entre los repositorios: el backend incorporó las operaciones de conversación y el frontend añadió la interfaz para consultar sobre una planta. El equipo también organizó la documentación y las evidencias de la entrega TB2.
 
-**Colaboración en los repositorios de código**
+**Actividad en los repositorios**
 
-Durante el Sprint 1 se registraron cambios en los repositorios de la aplicación y de la API. En [AquaSave-Frontend](https://github.com/EcoDrop-Org/AquaSave-Frontend/commits/main/), Steven Mathew Roca Tineo incorporó la [interfaz de conversación del asistente](https://github.com/EcoDrop-Org/AquaSave-Frontend/commit/66467907). En [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend/commits/main/), incorporó los [endpoints del asistente de plantas](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/afd46c07). Ambos cambios permiten rastrear la implementación de la misma funcionalidad en la aplicación y en la API.
+Entre el 26 de octubre y el 10 de noviembre de 2026 se registraron 76 commits sin contar fusiones en las ramas consultadas.
 
-Entre el 26 de octubre y el 10 de noviembre de 2026, el equipo registró 76 commits en los repositorios del proyecto, sin contar las fusiones de ramas.
+| Repositorio | Rama | Commits sin fusiones |
+|---|---|---:|
+| [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend/commits/main/) | `main` | 17 |
+| [AquaSave-Frontend](https://github.com/EcoDrop-Org/AquaSave-Frontend/commits/main/) | `main` | 13 |
+| [AquaSave-Report](https://github.com/EcoDrop-Org/AquaSave-Report/commits/develop/) | `develop` | 46 |
+| AquaSave-LandingPage, AquaSave-EdgeAPI y AquaSave-Device | `main` | 0 en cada repositorio |
+| **Total** | | **76** |
 
-| Repositorio | Commits del periodo | Autor que figura en Git |
-|---|---:|---|
-| Frontend | 13 | matthewsrt29 |
-| Backend | 17 | matthewsrt29 |
-| Device, EdgeAPI y LandingPage | 0 en cada repositorio | Sin commits en este intervalo |
-| Report | 46 | Luis Gustavo Román Pajuelo |
+**Participación del equipo**
 
-| Integrante | Participación documentada en el sprint |
+| Integrante | Aporte y evidencia |
 |---|---|
-| Steven Mathew Roca Tineo | Código del asistente, recomendaciones y acceso por perfil en frontend y backend. Los cambios del asistente enlazados arriba permiten seguir el recorrido entre cliente y API. |
-| Luis Gustavo Román Pajuelo | Evidencias de implementación, ajustes del diseño y consolidación del informe. El historial registra 46 commits de documentación. |
-| Maylhy Olinda Gutiérrez Condo | El backlog le asigna revisión de Inicio, lecturas, historial y contenidos de la landing. |
-| Sandra Paula Luyo Correa | El backlog le asigna plantas, vinculación, perfil, análisis y trazabilidad. |
-| Luis Piero Rodríguez Rodríguez | El backlog le asigna autenticación, autorización y consulta al asistente. |
+| Steven Mathew Roca Tineo | Implementó el asistente de plantas. Incorporó las operaciones de conversación en el [backend](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/afd46c07884faad1180947a79f5ef4bccb48737b) y la interfaz del chat en el [frontend](https://github.com/EcoDrop-Org/AquaSave-Frontend/commit/66467907043e51e3c8e664c17f0f4a78a151317f). |
+| Luis Piero Rodríguez Rodríguez | En el Sprint Backlog tuvo a su cargo el seguimiento del registro, el inicio de sesión, la separación de permisos entre cuentas y la consulta al asistente. Estas responsabilidades se registran en las tareas T10, T11, T12 y T23 de la sección 7.2.1.2. |
+| Luis Gustavo Román Pajuelo | Consolidó las evidencias de implementación y actualizó la documentación de AquaSave. El historial del informe registra cambios en las referencias de imágenes y en la organización de los encabezados. |
+| Sandra Paula Luyo Correo | El Sprint Backlog le asignó el seguimiento de la vinculación de dispositivos, la gestión de plantas, el perfil, el análisis de consumo y la trazabilidad del informe. Como parte de la documentación de TB2, incorporó [las fichas y capturas de dos entrevistas de validación](https://github.com/EcoDrop-Org/AquaSave-Report/commit/d7092365acdb3b2766fb7eb18efb42c1d6077863) el 13 de noviembre, después del cierre del sprint. |
+| Maylhy Olinda Gutiérrez Condo | El Sprint Backlog le asignó los contenidos de presentación y ayuda de la landing, así como el seguimiento de Inicio, las lecturas de humedad y temperatura y el historial de riego. El registro de versiones de TB2 también documenta su responsabilidad de relacionar estas vistas con las necesidades de los usuarios. |
 
-Las siguientes figuras muestran la actividad del repositorio del informe en GitHub Pulse y Contributors.
+**Evidencia visual de la colaboración**
 
-La primera captura muestra el resumen de actividad de GitHub Pulse: se registraron contribuciones de cinco autores y se integraron dos solicitudes de cambio.
+<p align="center">
+  <img src="image/backend-s1.png" alt="Selección de commits de AquaSave-Backend durante el Sprint 1" width="1000">
+</p>
+
+*Figura. Selección de commits del backend durante el Sprint 1.*
+
+<p align="center">
+  <img src="image/frontend-s1.png" alt="Selección de commits de AquaSave-Frontend durante el Sprint 1" width="1000">
+</p>
+
+*Figura. Selección de commits del frontend durante el Sprint 1.*
+
+Las siguientes capturas complementan el historial de los repositorios de código con una vista de la actividad en el repositorio del informe de TB2.
 
 <p align="center">
   <img src="image/colaboracion_tb2_pulse.png" alt="Resumen de actividad de AquaSave-Report en GitHub Pulse" width="1000">
 </p>
 
-La segunda captura muestra las cinco cuentas del equipo en la vista Contributors. Se incluye como referencia histórica de la participación de cada integrante en el repositorio.
+*Figura. Actividad del repositorio del informe en GitHub Pulse.*
 
 <p align="center">
-  <img src="image/colaboracion_tb2_contributors.png" alt="Actividad de las cinco cuentas del equipo EcoDrop en GitHub Contributors" width="1000">
+  <img src="image/colaboracion_tb2_contributors.png" alt="Actividad histórica de los colaboradores de AquaSave-Report" width="1000">
 </p>
 
-
-Los cambios del informe durante el Sprint 1 quedaron registrados en la rama develop del repositorio AquaSave-Report.
+*Figura. Vista histórica de los colaboradores del repositorio del informe.*
 
 #### 7.2.2. Sprint 2
 
