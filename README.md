@@ -4002,13 +4002,13 @@ La API se ejecuta como servicio Node.js en Render y utiliza PostgreSQL para la p
 
 *Servicio Node.js y recurso PostgreSQL en el panel de Render.*
 
-El registro de despliegue muestra la aplicación de migraciones, el inicio de AquaSave API y la dirección pública del servicio. La captura conserva la fecha del evento mostrado, 13 de junio de 2026, como antecedente de la configuración de publicación.
+El **3 de diciembre de 2026 a la 1:52 p. m. (hora de Lima)**, Render completó el despliegue automático de AquaSave API. El panel muestra el servicio como activo y el registro confirma que se aplicaron las migraciones de la base de datos y que la API quedó disponible en su URL pública.
 
 <p align="center">
-  <img src="image/render-deploy-log.png" alt="Registro de publicación del backend en Render" width="1000">
+  <img src="image/render-deploy-log2.png" alt="Despliegue del backend de AquaSave en Render el 3 de diciembre de 2026" width="1000">
 </p>
 
-*Registro de despliegue del backend: migraciones aplicadas y servicio iniciado.*
+*Registro de despliegue del backend en Render: migraciones aplicadas y servicio activo.*
 
 - **API:** [AquaSave Backend](https://aquasave-backend.onrender.com).
 - **Comprobación de salud:** [GET /health](https://aquasave-backend.onrender.com/health).
@@ -4022,7 +4022,7 @@ La EdgeAPI se configura como un servicio Node.js desplegado en Fly.io. Actúa co
 - **Punto de salud:** [EdgeAPI /health](https://aquasave-edgeapi.fly.dev/health).
 - **Configuración del servicio:** [Commit de incorporación de la comprobación de salud](https://github.com/EcoDrop-Org/AquaSave-EdgeAPI/commit/9741ecf6c7496f4e110fe1f1900047ecaf24cb9c).
 
-Como antecedente, en la comprobación documentada del 6 de noviembre de 2026, el punto de salud respondió HTTP `503`. Este registro describe la disponibilidad observada en esa consulta.
+El **4 de diciembre de 2026** se verificó el punto de salud de EdgeAPI en Fly.io. La solicitud a `/health` respondió con HTTP `200` y devolvió `{"status":"ok","service":"aquasave-edge"}`, lo que confirma que el servicio estaba respondiendo al momento de la consulta.
 
 **Broker y dispositivo IoT**
 
