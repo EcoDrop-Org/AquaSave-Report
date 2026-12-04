@@ -123,7 +123,7 @@ El equipo también atendió las observaciones de TB2. Se actualizaron los mock-u
 La siguiente captura presenta la actividad registrada en AquaSave-Report durante la preparación de TF1. Permite observar cómo se distribuyeron en el tiempo las actualizaciones del informe y de sus recursos visuales.
 
 <p align="center">
-  <img src="image/insights-tf1.png" alt="Analíticos de colaboración del repositorio AquaSave-Report durante TF1" width="1000">
+  <img src="image/report-sp2.png" alt="Analíticos de colaboración del repositorio AquaSave-Report durante TF1" width="1000">
 </p>
 
 ### Historial de commits
