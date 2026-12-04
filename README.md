@@ -126,9 +126,9 @@ La siguiente captura presenta la actividad registrada en AquaSave-Report durante
   <img src="image/reports-sp2.png" alt="Analíticos de colaboración del repositorio AquaSave-Report durante TF1" width="1000">
 </p>
 
-### Historial de commits
+### Actualizaciones finales del informe
 
-El historial de la rama `develop` permite identificar cuándo se incorporaron los videos de los prototipos, las evidencias de despliegue y la documentación del Sprint 2. Los mensajes de los commits permiten relacionar cada modificación con el apartado del informe que se actualizó.
+La siguiente captura muestra los ajustes registrados en la rama `develop` después del corte `09d9ad1`, como la incorporación de evidencias de colaboración y la corrección de referencias a imágenes.
 
 <p align="center">
   <img src="image/commits-tf1.png" alt="Historial de commits del informe de AquaSave correspondiente a TF1" width="1000">
