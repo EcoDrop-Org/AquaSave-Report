@@ -21,8 +21,8 @@
   <br>
   
   <p align="center">Integrantes:</p>
-  <p align="center"><code>U202311220</code> - Gutierrez Condo, Maylhy Olinda</p>
-  <p align="center"><code>U20221C362</code> - Luyo Correa, Sandra Paula</p>
+  <p align="center"><code>U202311220</code> - Gutiérrez Condo, Maylhy Olinda</p>
+  <p align="center"><code>U202314513</code> - Luyo Correa, Sandra Paula</p>
   <p align="center"><code>U202311361</code> - Roca Tineo, Steven Mathew</p>
   <p align="center"><code>U202311334</code> - Rodríguez Rodríguez, Luis Piero</p>
   <p align="center"><code>U202123373</code> - Román Pajuelo, Luis Gustavo</p>
@@ -41,12 +41,15 @@
 | AV1 | 25/09/2026 | - Gutiérrez Condo, Maylhy Olinda<br>- Luyo Correa, Sandra Paula<br>- Roca Tineo, Steven Mathew<br>- Rodríguez Rodríguez, Luis Piero<br>- Román Pajuelo, Luis Gustavo | **Maylhy Olinda:** elaboración del Startup Profile, antecedentes, problemática, objetivos y descripción de los segmentos objetivo.<br><br>**Sandra Paula:** documentación de EventStorming, Candidate Context Discovery y diagramas de arquitectura C4; organización del índice y revisión de coherencia del informe.<br><br>**Steven Mathew:** desarrollo de Lean UX, análisis competitivo y diseño de entrevistas.<br><br>**Luis Piero:** elaboración del registro y análisis de entrevistas, User Personas, User Task Matrix, Empathy Mapping, historias de usuario y Product Backlog.<br><br>**Luis Gustavo:** desarrollo del Design Purpose, inputs e iteraciones de ADD, escenarios de calidad y Architectural Drivers Backlog. |
 | TP1 | 08/10/2026 | - Gutiérrez Condo, Maylhy Olinda<br>- Luyo Correa, Sandra Paula<br>- Roca Tineo, Steven Mathew<br>- Rodríguez Rodríguez, Luis Piero<br>- Román Pajuelo, Luis Gustavo<br> | **Maylhy Olinda:** revisión de la propuesta de valor y los segmentos; elaboración de conclusiones y recomendaciones correspondientes al trabajo parcial.<br><br>**Sandra Paula:** alineación de las descripciones técnicas con Flutter/Dart, Node.js/Express/TypeScript y PostgreSQL; actualización del índice, registro de versiones y Student Outcome, identificando el primer avance como AV1 y diferenciando las capacidades implementadas de las propuestas.<br><br>**Steven Mathew:** desarrollo de los lineamientos de estilo y la arquitectura de información del capítulo VI, Solution UX Design.<br><br>**Luis Piero:** documentación de los wireframes y mock-ups de la landing page, wireframes de las aplicaciones y wireflows de los principales recorridos.<br><br>**Luis Gustavo:** desarrollo del capítulo V, Tactical-Level Software Design, incluyendo capas, componentes, clases y modelos de datos de los cinco bounded contexts. |
 | TB2 | 11/11/2026 | - Gutiérrez Condo, Maylhy Olinda<br>- Luyo Correa, Sandra Paula<br>- Roca Tineo, Steven Mathew<br>- Rodríguez Rodríguez, Luis Piero<br>- Román Pajuelo, Luis Gustavo | Actualización de los mock-ups con capturas de la aplicación; incorporación del capítulo VII con configuración de software, planificación y backlog, evidencias de implementación, pruebas, servicios, despliegue y colaboración. Documentación de recomendaciones y asistente con Gemini; diseño de las sesiones de validación; actualización de conclusiones y apartados iniciales.<br><br>**Distribución propuesta de responsabilidades:**<br><br>**Gutiérrez Condo, Maylhy Olinda:** revisión de las descripciones de Inicio, lecturas y seguimiento de plantas; relación de las necesidades de los usuarios con las conclusiones del entregable.<br><br>**Luyo Correa, Sandra Paula:** documentación de gestión de plantas, perfil y análisis; organización del registro de versiones, Student Outcome e índice.<br><br>**Roca Tineo, Steven Mathew:** explicación de las recomendaciones por planta, el apoyo de Gemini, los servicios externos y la separación entre orientación y control.<br><br>**Rodríguez Rodríguez, Luis Piero:** documentación del acceso a la cuenta, la autorización y el asistente; organización del diseño de las sesiones de validación.<br><br>**Román Pajuelo, Luis Gustavo:** consolidación del capítulo VII, Planning y Backlog, integración de productos y relación de evidencias de desarrollo, pruebas y despliegue. |
+| TF | 04/12/2026 | EcoDrop | Actualización de diseño, prototipos, aceptación y despliegues. Propuesta hipotética de n8n en Design Purpose. [Matriz de revisión del informe y el producto](evidencia/auditoria/Revision.md). |
 
 # Project Report Collaboration Insights
 
 **Repositorio del informe:** [EcoDrop-Org/AquaSave-Report](https://github.com/EcoDrop-Org/AquaSave-Report)
 
 **Rama de publicación del informe:** [main](https://github.com/EcoDrop-Org/AquaSave-Report/tree/main)
+
+Las referencias de esta revisión corresponden a las ramas y commits indicados en el [inventario de ramas](evidencia/auditoria/Ramas.csv).
 
 El informe de AquaSave se elaboró de manera colaborativa mediante la distribución de secciones entre los integrantes del equipo. Cada aporte comprendió la redacción del contenido, la preparación de diagramas o recursos visuales y la revisión de su coherencia con las demás secciones.
 
@@ -662,14 +665,14 @@ El análisis competitivo es una herramienta clave por su importancia en la toma 
     <tr>
       <td rowspan="2" style="padding: 10px; border: 1px solid #ddd; background-color: #fafafa; font-weight: bold; vertical-align: top; text-align: center;">Perfil</td>
       <td style="padding: 10px; border: 1px solid #ddd; background-color: #fafafa; font-weight: bold; vertical-align: top;">Overview</td>
-      <td style="padding: 10px; border: 1px solid #ddd; vertical-align: top;">Sistema IoT (ESP32) con monitoreo de caudal y app multiplataforma en Flutter.</td>
+      <td style="padding: 10px; border: 1px solid #ddd; vertical-align: top;">Sistema IoT (ESP32) con monitoreo de humedad, estimación del consumo y app multiplataforma en Flutter.</td>
       <td style="padding: 10px; border: 1px solid #ddd; vertical-align: top;">El líder en software de riego inteligente para el hogar, basado en la nube.</td>
       <td style="padding: 10px; border: 1px solid #ddd; vertical-align: top;">Hardware de riego tradicional adaptado a IoT con gran presencia en retail.</td>
       <td style="padding: 10px; border: 1px solid #ddd; vertical-align: top;">Solución Open Source basada en microcontroladores para control local y total.</td>
     </tr>
     <tr>
       <td style="padding: 10px; border: 1px solid #ddd; background-color: #fafafa; font-weight: bold; vertical-align: top;">Ventaja competitiva. ¿Qué valor ofrece a los clientes?</td>
-      <td style="padding: 10px; border: 1px solid #ddd; vertical-align: top;">Datos de caudal y humedad real en tiempo real vs. solo pronóstico.</td>
+      <td style="padding: 10px; border: 1px solid #ddd; vertical-align: top;">Humedad del sustrato medida en el kit y pronóstico para la ubicación de la planta.</td>
       <td style="padding: 10px; border: 1px solid #ddd; vertical-align: top;">Inteligencia de software y algoritmos climáticos extremadamente pulidos.</td>
       <td style="padding: 10px; border: 1px solid #ddd; vertical-align: top;">Bajo costo inicial y facilidad de instalación para el usuario no técnico.</td>
       <td style="padding: 10px; border: 1px solid #ddd; vertical-align: top;">Sin dependencia de la nube (privacidad) y personalización total del código.</td>
@@ -714,7 +717,7 @@ El análisis competitivo es una herramienta clave por su importancia en la toma 
     <tr>
       <td rowspan="4" style="padding: 10px; border: 1px solid #ddd; background-color: #fafafa; font-weight: bold; vertical-align: top; text-align: center;">Análisis SWOT</td>
       <td style="padding: 10px; border: 1px solid #ddd; background-color: #fafafa; font-weight: bold; vertical-align: top;">Fortalezas</td>
-      <td style="padding: 10px; border: 1px solid #ddd; vertical-align: top;">Control total del stack (Flutter/ESP32); medición de caudal real.</td>
+      <td style="padding: 10px; border: 1px solid #ddd; vertical-align: top;">Control total del stack (Flutter/ESP32); estimación de volumen por duración y caudal nominal de la bomba.</td>
       <td style="padding: 10px; border: 1px solid #ddd; vertical-align: top;">Marca reconocida; ecosistema de integraciones muy robusto.</td>
       <td style="padding: 10px; border: 1px solid #ddd; vertical-align: top;">Infraestructura de hardware masiva y red de distribución física.</td>
       <td style="padding: 10px; border: 1px solid #ddd; vertical-align: top;">Flexibilidad de hardware y software; independencia de servidores externos.</td>
@@ -747,7 +750,7 @@ El análisis competitivo es una herramienta clave por su importancia en la toma 
 
 **Estrategias generales de AquaSave:**
 
-- Diferenciación por precisión híbrida: Uso de sensores locales (caudal y humedad) cruzados con APIs climáticas para una toma de decisiones superior al promedio del mercado.
+- Diferenciación por precisión híbrida: Uso de la humedad medida localmente y del pronóstico para orientar el riego. La comparación con otros productos requiere una evaluación bajo condiciones equivalentes.
 
 - Integración end-to-end simplificada: Ecosistema cerrado pero flexible entre hardware (ESP32), API propietaria y aplicaciones multiplataforma (Móvil/Web).
 
@@ -769,7 +772,7 @@ El análisis competitivo es una herramienta clave por su importancia en la toma 
     <tr>
       <td><b>Rachio</b></td>
       <td>Superar la dependencia de datos meteorológicos externos.</td>
-      <td>Posicionar a AquaSave como un sistema de "precisión real" que utiliza sensores de humedad y caudal en sitio, evitando errores de riego basados en estaciones climáticas lejanas o inexactas.</td>
+      <td>Posicionar a AquaSave como un sistema que combina la humedad del sustrato con el pronóstico. El volumen de agua se estima a partir del caudal nominal y la duración del riego.</td>
     </tr>
     <tr>
       <td><b>Orbit B-hyve</b></td>
@@ -1359,6 +1362,22 @@ Los objetivos del diseño son:
 4. Mantener límites locales de operación para impedir que una interrupción de red prolongue indefinidamente un ciclo de riego.
 5. Incorporar servicios climáticos y recomendaciones apoyadas por IA sin entregarles el control directo del actuador.
 6. Conservar el origen y el método de obtención de los datos utilizados en el historial y las métricas de consumo.
+
+##### Tecnologías emergentes y propuesta de uso de n8n
+
+**IoT e inteligencia artificial en la solución actual.** El ESP32 mide la humedad del sustrato y, cuando dispone de una lectura válida, la temperatura y la humedad del aire. La EdgeAPI comunica las lecturas al backend mediante el puente MQTT–HTTP. El firmware aplica sus límites locales al accionar la bomba. Para recomendar si conviene regar, el backend evalúa la especie, la humedad disponible y el pronóstico. Gemini ayuda a explicar el resultado y a responder preguntas sobre las plantas de la cuenta. Su utilidad se evaluaría comparando cuántos usuarios interpretan correctamente la misma recomendación con el texto de reglas y con el texto enriquecido. El ahorro de agua requeriría una medición independiente.
+
+**Problema que proponemos automatizar.** Una alerta crítica de una maceta puede quedar sin atender mientras su dueño está fuera y no abre la aplicación. Por ejemplo, una lectura inválida del sensor requiere revisar la conexión del kit. Avisar que la planta necesita agua en ese caso llevaría a una decisión equivocada.
+
+**Mejora futura con n8n.** El usuario elegiría recibir avisos en un canal autorizado. Cada quince minutos, un flujo programado consultaría las alertas abiertas de esa cuenta mediante `GET /api/alerts?open=true`, con un permiso de lectura que habría que habilitar para la integración. Filtraría las críticas y comprobaría el identificador de cada alerta en un registro de envíos. Para una alerta nueva, enviaría el nombre de la planta, el motivo y el acceso a AquaSave. Para el ejemplo del sensor, pediría revisar el kit. Registraría la confirmación del canal para evitar repetir el aviso en la siguiente consulta. Ante un fallo de entrega, conservaría el aviso pendiente y limitaría los reintentos.
+
+**Justificación y alcance.** n8n permitiría adaptar el horario, el canal y los reintentos sin modificar el firmware ni duplicar las reglas que generan las alertas. Un piloto compararía el tiempo desde la generación de la alerta hasta su atención, los avisos duplicados y las entregas fallidas respecto del seguimiento manual en la app. El flujo es una propuesta hipotética del trabajo final. La solución entregada funciona sin n8n y la automatización propuesta carecería de permisos para accionar el riego.
+
+La propuesta usaría los nodos [Schedule Trigger](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger/), [HTTP Request](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/) e [If](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.if/).
+
+![Propuesta de n8n para avisos críticos de AquaSave](evidencia/n8n/aviso-critico.png)
+
+Material para la exposición y el video final: [lámina editable](evidencia/n8n/aviso-critico.svg), [pauta oral](evidencia/n8n/pauta.md) y [segmento narrado de 50 segundos](evidencia/n8n/propuesta-narrada.mp4).
 
 #### 4.1.2. Attribute-Driven Design Inputs
 
@@ -2384,7 +2403,7 @@ El nivel de experiencia se conserva en `users.profile_type`; la aplicación util
 
 ### 5.4. Bounded Context: Monetization
 
-Monetization define el modelo previsto para consultar planes y gestionar prestaciones opcionales. Este contexto se conserva en el diseño de AquaSave, pero la implementación base revisada no contiene un módulo de facturación operativo.
+El módulo de planes de servicio permite comparar prestaciones y gestionar una suscripción por cuenta. Los diagramas de Monetization amplían ese alcance con un modelo de facturación, medios de pago y transacciones para una fase posterior.
 
 #### 5.4.1. Domain Layer
 
@@ -2420,15 +2439,11 @@ Monetization define el modelo previsto para consultar planes y gestionar prestac
 
 #### 5.4.2. Interface Layer
 
-**Controllers propuestos:**
-
-- `PlanController`: consulta la comparación de planes bajo una interfaz prevista como `/api/plans`.
-- `SubscriptionController`: consulta y gestiona suscripciones bajo `/api/subscriptions`.
-- `PaymentController`: coordina las operaciones verificadas del proveedor bajo `/api/payments`.
-
-Estas rutas son contratos propuestos; no se incluyen como endpoints existentes. Cuando se implementen, utilizarán manejadores de Express, autenticación y validación de las confirmaciones externas.
+El módulo `service-plans` expone un catálogo público en `GET /api/plans` con los planes Gratuito, Cuidado y Huerto. Para una cuenta autenticada, `GET`, `POST` y `DELETE /api/plans/subscription` permiten consultar, activar y cancelar la suscripción. Flutter presenta las opciones en la pantalla Planes. El pago con tarjeta, el cobro recurrente y los reembolsos pertenecen al diseño futuro. [Router de planes](https://github.com/EcoDrop-Org/AquaSave-Backend/blob/dcfe8db/src/contexts/service-plans/interfaces/http/plan.routes.ts)
 
 #### 5.4.3. Application Layer
+
+En la versión entregada, `ManageSubscriptionService` consulta el catálogo, recupera la suscripción de la cuenta y gestiona el alta y la cancelación. Los siguientes elementos amplían ese servicio en el diseño de facturación.
 
 **Command Services propuestos:**
 
@@ -2450,9 +2465,9 @@ Estas rutas son contratos propuestos; no se incluyen como endpoints existentes. 
 
 #### 5.4.4. Infrastructure Layer
 
-**Persistence / Repositories propuestos:**
+**Persistencia actual y diseño de pagos:**
 
-- `PostgresSubscriptionRepository`: implementará el almacenamiento de suscripciones con consultas por usuario y estado.
+- `PgSubscriptionRepository` persiste las suscripciones por cuenta en PostgreSQL y `FileSubscriptionRepository` ofrece almacenamiento local para desarrollo y pruebas.
 - `PostgresPaymentTransactionRepository`: conservará referencias externas únicas y resultados de cada operación.
 
 **External Services:**
@@ -2483,7 +2498,7 @@ El modelo relaciona suscripciones, medios de pago y transacciones, manteniendo l
 
 El diseño propone `subscriptions`, `payment_methods`, `payment_transactions` y `billing_grace_periods`. Una suscripción puede asociar varias transacciones; cada registro conserva una PK y las referencias necesarias para su trazabilidad.
 
-La implementación deberá establecer FKs internas, unicidad de referencias de pago y precisión decimal para importes. Las referencias a usuarios respetarán los límites del contexto. Estas tablas no forman parte de las migraciones base actuales.
+La implementación deberá establecer FKs internas, unicidad de referencias de pago y precisión decimal para importes. Las referencias a usuarios respetarán los límites del contexto. La migración actual ya crea `subscriptions`. Las tablas de medios de pago, transacciones y periodos de gracia que aparecen en la figura corresponden al diseño futuro.
 
 <p align="center">
   <img src="image/b4.png" alt="Diseño lógico de base de datos propuesto para Monetization" width="1000">
@@ -2845,7 +2860,7 @@ El resultado permite asociar una etiqueta y coordenadas al dispositivo. La inter
 
 - En Mis plantas, el usuario elige una ficha por su nombre y consulta la especie y los datos disponibles de esa planta.
 - Las consultas de historial y análisis conservan el dispositivo seleccionado.
-- El diseño de filtros por periodo permite acotar registros sin cambiar su procedencia.
+- El análisis consulta los registros de la unidad seleccionada para el periodo correspondiente.
 - Si la búsqueda no produce un resultado, se debe permitir corregir los datos sin utilizar una ubicación ficticia.
 
 La aplicación permite elegir una especie del catálogo. Por separado, la API ofrece sugerencias por nombre con imágenes de referencia; si no encuentra coincidencias puede consultar a Gemini por nombres alternativos. Este mecanismo no identifica una especie a partir de una fotografía tomada por el usuario.
@@ -2904,8 +2919,10 @@ La navegación conserva las mismas secciones en web y Android, ajustando su pres
 | :--- | :--- | :--- |
 | Público | Landing y accesos publicados. | No exige autenticación. |
 | Acceso | Inicio de sesión y registro. | Disponible antes de ingresar a la cuenta. |
-| Operativo | Inicio, Mis plantas, Asistente, Análisis, Historial, Perfil y Configuración. | Requiere una sesión válida. |
+| Operativo | Inicio, Mis plantas, Asistente, Análisis, Alertas, Historial, Planes, Perfil y Configuración en el cliente. La barra móvil presenta siete accesos. | Requiere una sesión válida. |
 | Detalle | Unidad, configuración y registros asociados. | Requiere que el recurso pertenezca a la cuenta. |
+
+En la versión Flutter `764358d`, la barra estrecha tiene un defecto de correspondencia entre sus etiquetas y el índice de destino. Historial abre Alertas, Perfil abre Historial y Configuración abre Planes. Estos tres recorridos móviles quedan pendientes de corrección y de una prueba de navegación.
 
 El identificador de la unidad seleccionada se conserva al consultar sus datos o solicitar una acción. Si el usuario cambia de dispositivo, un resultado pendiente no debe atribuirse al nuevo kit.
 
@@ -2928,19 +2945,41 @@ La landing page presenta el problema, la propuesta de AquaSave y los pasos para 
 
 El wireframe define la jerarquía de las secciones, el espacio reservado a los recursos visuales y los puntos de acceso. La navegación superior permite llegar a beneficios, funcionamiento, características y contacto.
 
+**Desktop Web Browser**
+
 <p align="center">
-  <img src="image/wireframeLading.png" alt="Wireframe de la landing page de AquaSave" width="70%">
+  <img src="image/wireframeLading.png" alt="Wireframe de la landing de escritorio con navegación horizontal y tarjetas en varias columnas" width="70%">
 </p>
 
-En pantallas estrechas, se plantea conservar el orden de lectura y apilar las tarjetas. Los accesos a aplicaciones o tiendas deben mostrarse como enlaces disponibles únicamente cuando exista su destino; su presencia en el wireframe no demuestra una publicación.
+**Mobile Web Browser**
+
+A 390 px de ancho, la cabecera reúne la marca, el selector de idioma y el botón de menú. El titular y los dos accesos preceden a la ilustración del kit. Al desplazarse, los beneficios, los pasos y las funcionalidades aparecen en una columna. El formulario dispone sus campos uno debajo de otro.
+
+<p align="center">
+  <a href="image/landing-wireframe-movil.png"><img src="image/landing-wireframe-movil-portada.png" alt="Wireframe móvil con cabecera compacta, titular, dos acciones e ilustración del kit" width="320"></a>
+</p>
+
+[Abrir el wireframe móvil completo, desde la cabecera hasta el pie](image/landing-wireframe-movil.png). La estructura y las proporciones se tomaron del diseño adaptable de la landing.
 
 #### 6.3.2. Landing Page Mock-up
 
 El mock-up aplica la identidad visual mediante la paleta natural, el logotipo, las ilustraciones y las tarjetas de contenido. La propuesta utiliza llamadas a la acción visibles y bloques breves para facilitar el recorrido.
 
+**Desktop Web Browser**
+
 <p align="center">
-  <img src="image/mockup-landing.png" alt="Mock-up de la landing page de AquaSave" width="70%">
+  <img src="image/mockup-landing.png" alt="Mock-up de la landing de escritorio con cabecera, secciones de contenido y pie" width="70%">
 </p>
+
+**Mobile Web Browser**
+
+La vista móvil de la landing en español mantiene la marca y sitúa **Empezar** y **Ver cómo funciona** antes de la maceta. La vista completa muestra las tarjetas de beneficios, los tres pasos, las funcionalidades, el equipo, el mensaje de sostenibilidad, el contacto y los accesos finales.
+
+<p align="center">
+  <a href="image/landing-mockup-movil.png"><img src="image/landing-mockup-movil-portada.png" alt="Portada de la landing móvil de AquaSave en español, con menú, llamadas a la acción y maceta" width="320"></a>
+</p>
+
+[Abrir el mock-up móvil completo](image/landing-mockup-movil.png). La vista de alta fidelidad reproduce el HTML y los estilos de [AquaSave-LandingPage en la revisión eb458b8](https://github.com/EcoDrop-Org/AquaSave-LandingPage/tree/eb458b8b10cee78d90f69e72b0f1ef1091c7e84f) en una ventana de 390 × 844 px. En esa revisión, las insignias de las tiendas conducen a la aplicación web.
 
 Los mensajes de sostenibilidad expresan el propósito del producto. Los valores concretos de ahorro deberán sustentarse con registros comparables antes de comunicarse como resultados.
 
@@ -3045,7 +3084,7 @@ Los campos del diseño se presentan únicamente cuando exista información que l
 
 #### 6.4.2. Applications Wireflow Diagrams
 
-Los wireflows relacionan pantallas con los pasos de tres objetivos del usuario. Las imágenes muestran los recorridos principales; los escenarios alternativos se describen para completar el comportamiento esperado sin modificar los diagramas.
+Los wireflows relacionan pantallas con los pasos de tres objetivos del usuario. Los recorridos siguientes combinan las pantallas de referencia con los pasos que permiten avanzar o volver para corregir los datos.
 
 **User Goal 1: Registrarse o iniciar sesión en AquaSave**
 
@@ -3056,7 +3095,7 @@ Los wireflows relacionan pantallas con los pasos de tres objetivos del usuario. 
 - **Resultado:** una sesión válida con acceso a los recursos propios. Inicio de sesión y registro son alternativas de acceso, no pasos obligatorios consecutivos.
 
 <p align="center">
-  <img src="image/userflow.png" alt="Wireflow del acceso a AquaSave" width="90%">
+  <img src="image/userflow-login.png" alt="Wireflow del acceso a AquaSave" width="90%">
 </p>
 
 **User Goal 2: Agregar un nuevo dispositivo IoT**
@@ -3068,7 +3107,7 @@ Los wireflows relacionan pantallas con los pasos de tres objetivos del usuario. 
 - **Resultado:** dispositivo identificado y asociado a la cuenta. El estado conectado requiere información del equipo y no únicamente haber terminado el formulario.
 
 <p align="center">
-  <img src="image/userflow (1).png" alt="Wireflow de vinculación del dispositivo IoT" width="90%">
+  <img src="image/userflow-agregar-dispositivo.png" alt="Wireflow de vinculación del dispositivo IoT" width="90%">
 </p>
 
 **User Goal 3: Registrar y consultar una planta**
@@ -3080,7 +3119,7 @@ Los wireflows relacionan pantallas con los pasos de tres objetivos del usuario. 
 - **Resultado:** la ficha queda asociada a la cuenta y conserva la identificación de la planta aunque todavía no reciba mediciones.
 
 <p align="center">
-  <img src="image/userflow (2).png" alt="Wireflow de registro y consulta de una planta" width="90%">
+  <img src="image/userflow-registrar-planta-huerto.png" alt="Wireflow de registro y consulta de una planta" width="90%">
 </p>
 
 #### 6.4.3. Applications Mock-ups
@@ -3218,6 +3257,20 @@ La pantalla reúne las preferencias de notificaciones y la programación del rie
 **Archivo de diseño móvil:** [AquaSave en Figma](https://www.figma.com/design/pZztbeAUfk1x363ScNolMg/AquaSave?node-id=0-1). En el panel izquierdo, consulta las páginas **Movil A** y **Movil B**.
 
 
+**Índice de diseños por pantalla.** El [tablero web editable](https://www.figma.com/design/pZztbeAUfk1x363ScNolMg/AquaSave?node-id=205-112) reúne 20 pantallas y estados. Incluye acceso, registro, Inicio, lista de plantas, alta en cuatro pasos, edición, detalle, asistente, análisis, historial, perfil, configuración y confirmación de eliminación. Las páginas [Móvil A](https://www.figma.com/design/pZztbeAUfk1x363ScNolMg/AquaSave?node-id=329-5692) y [Móvil B](https://www.figma.com/design/pZztbeAUfk1x363ScNolMg/AquaSave?node-id=329-5693) muestran las variantes estrechas y sus estados.
+
+Los siguientes diseños complementarios proponen la distribución de las pantallas recientes en escritorio y móvil. La recuperación consta de dos pasos. En Alertas se muestra un aviso de ejemplo y en Planes se comparan las tres opciones del catálogo.
+
+**Escritorio**
+
+![Mock-ups de recuperación, cambio de contraseña, alertas y planes en escritorio](image/mockups-adicionales-web.png)
+
+**Móvil**
+
+![Mock-ups de recuperación, cambio de contraseña, alertas y planes en móvil](image/mockups-adicionales-movil.png)
+
+Fuentes editables de las propuestas: [solicitud de código](evidencia/diseno/recuperar.html), [nueva contraseña](evidencia/diseno/restablecer.html), [alertas](evidencia/diseno/alertas.html) y [planes](evidencia/diseno/planes.html).
+
 #### 6.4.4. Applications User Flow Diagrams
 
 Los diagramas presentan los recorridos de AquaSave para usuarios principiantes y expertos. Cada flujo muestra el punto de partida, las decisiones del usuario, las rutas alternativas y el resultado esperado. Las capturas de Figma ilustran las pantallas principales: el flujo de acceso muestra ejemplos web y móvil, mientras que los otros dos muestran ejemplos de la versión móvil.
@@ -3268,17 +3321,23 @@ Los recorridos se organizan según los objetivos de usuario documentados para la
 | Agregar un nuevo dispositivo IoT | Acceso desde Mis plantas al registro de una unidad, ingreso de sus datos y consulta de la unidad agregada. | Representar la organización del kit dentro de la cuenta y su relación con la información de cuidado. |
 | Registrar y consultar una planta | Registro o selección de una planta, consulta de su detalle y acceso a la orientación y al asistente. | Reunir la identificación de la planta y las consultas sobre su cuidado en un recorrido continuo. |
 
-**Video de navegación de los prototipos web y móvil**
+**Prototipo web · Acceder y consultar una planta**
 
-La grabación proporcionada reúne la presentación de los prototipos web y móvil de AquaSave. Este recurso complementa los diagramas de navegación y permite revisar las transiciones entre las pantallas de ambas experiencias.
-
-**Enlace al video:** [Ver la navegación de los prototipos web y móvil de AquaSave](https://bit.ly/48cM7Hr).
+Desde el botón de acceso del prototipo se llega a Inicio. El menú lateral permite consultar Mis plantas, abrir el Asistente y revisar Análisis e Historial. La grabación muestra los clics en el reproductor de Figma y las pantallas de ejemplo a las que conduce cada uno. [Ver el video web (MP4, 21 s)](evidencia/prototipos/web.mp4) · [Abrir el prototipo web en Figma](https://www.figma.com/proto/pZztbeAUfk1x363ScNolMg/AquaSave?page-id=0-1&node-id=224-2575&scaling=scale-down).
 
 <p align="center">
-  <a href="https://bit.ly/48cM7Hr">
-    <img src="image/aquasave-prototype-web-mobile-video.png" alt="Captura del video de prototipos de AquaSave: pantalla de inicio de sesión de la versión web en Figma" width="1000">
-  </a>
+  <img src="evidencia/prototipos/web.png" alt="Captura del prototipo web en Mis plantas, con la ficha de Albahaca de prueba y la opción Agregar planta." width="850">
 </p>
+
+**Prototipo móvil · Consultar al asistente**
+
+La secuencia presenta el asistente, la selección de una planta, la pregunta escrita, la espera y la conversación. La grabación recorre esos cinco estados con el control de avance del reproductor de Figma. La respuesta sobre la albahaca forma parte del diseño del prototipo. [Ver el video móvil (MP4, 17 s)](evidencia/prototipos/movil.mp4) · [Abrir el prototipo móvil en Figma](https://www.figma.com/proto/pZztbeAUfk1x363ScNolMg/AquaSave?page-id=329-5693&node-id=329-14868&scaling=scale-down).
+
+<p align="center">
+  <img src="evidencia/prototipos/movil.png" alt="Captura vertical del prototipo móvil con la conversación de ejemplo sobre el cuidado de la planta." width="250">
+</p>
+
+El equipo conserva también la [presentación conjunta de los prototipos web y móvil en Stream](https://bit.ly/48cM7Hr).
 
 
 **Recursos de diseño y navegación**
@@ -3587,7 +3646,33 @@ Los identificadores anteriores corresponden al último cambio encontrado para ca
 
 **Pruebas de aceptación con Gherkin**
 
-La revisión de los repositorios no identificó archivos `.feature` ni definiciones de Steps para una suite BDD. Los escenarios escritos en 3.2 describen aceptación, pero no constituyen pruebas automatizadas ejecutadas. Por tanto, esta sección no atribuye cobertura BDD a las pruebas unitarias o HTTP existentes.
+El 4 de diciembre de 2026 se ejecutó la suite de Cucumber.js 12.9.0 incorporada a la copia de entrega de AquaSave-Backend, basada en `dcfe8db`. Sus archivos Gherkin están en español y cada paso llama a la API Express local o comprueba su respuesta. Cada escenario utiliza una carpeta de datos temporal y una sesión independiente. La telemetría y los acuses se envían por las rutas HTTP del kit de prueba. Las consultas externas se mantienen sin conexión para verificar la respuesta por reglas.
+
+| Archivo de AquaSave-Backend | Escenarios ejecutados | Criterios del Sprint 1 comprobados |
+| :--- | :---: | :--- |
+| `features/cuentas.feature` | 4 | US01 y US02, registro y acceso con los dos perfiles y rechazo de un correo duplicado. TS08 y US33, aislamiento del listado y del detalle de las plantas entre cuentas. |
+| `features/riego.feature` | 5 | US09, US10 y US12, lectura de humedad, temperatura y conectividad. US13, US14 y US24, rechazo del inicio sin conexión, órdenes pendientes, acuse e historial. US34, US35, TS03 y TS12, diagnóstico con vigencia, orientación del asistente y ausencia de órdenes al consultar. |
+| `features/steps/api.mjs` | Definiciones de pasos | Los pasos crean cuentas y plantas de prueba, comunican telemetría y verifican por HTTP el resultado, la cola de órdenes y el historial. |
+
+Para reproducir la verificación, ejecutar desde la raíz de la copia de AquaSave-Backend con Node.js 24 y npm 11:
+
+```sh
+npm ci
+npm run test:acceptance
+npm test
+npm run typecheck
+```
+
+`test:acceptance` compila la aplicación antes de iniciar Cucumber. La ejecución con Node.js 24.11.1, npm 11.6.2 y Vitest 4.1.6 produjo:
+
+```text
+9 scenarios (9 passed)
+39 steps (39 passed)
+Test Files  9 passed (9)
+     Tests  61 passed (61)
+```
+
+La compilación, la instalación con el lockfile de entrega y la comprobación de tipos finalizaron correctamente. Las 61 pruebas de Vitest corresponden a nueve archivos sobre acceso, CORS, reglas de recomendación y riego, aplazamiento por lluvia, cálculo del consumo, fichas de plantas, alertas y suscripciones. Los nueve escenarios BDD cubren los criterios indicados en la tabla a nivel de API. La interfaz Flutter, PostgreSQL, el enlace MQTT, el montaje físico y la calidad de las respuestas de Gemini en línea requieren pruebas propias.
 
 **Fuentes de las pruebas documentadas**
 
@@ -3598,14 +3683,16 @@ La revisión de los repositorios no identificó archivos `.feature` ni definicio
 | Flujo de autenticación | [auth-flow.test.ts](https://github.com/EcoDrop-Org/AquaSave-Backend/blob/007e6a6c6faa522899bfb0bff502833f7417346c/src/contexts/identity-access/interfaces/http/auth-flow.test.ts) |
 | CORS | [app.cors.test.ts](https://github.com/EcoDrop-Org/AquaSave-Backend/blob/007e6a6c6faa522899bfb0bff502833f7417346c/src/app.cors.test.ts) |
 
-Estos enlaces permiten consultar el código de los casos descritos. La ejecución registrada corresponde a las 19 pruebas del backend; los seis casos Flutter se incluyen como inventario de pruebas del cliente.
+Estos enlaces documentan los archivos de la verificación del 6 de noviembre. Los seis casos Flutter corresponden al inventario de aquel corte. La ejecución del 4 de diciembre y los archivos Gherkin de la entrega se detallan arriba.
 
-**Salida registrada de las pruebas del backend**
+**Salida histórica de las pruebas del backend del 6 de noviembre**
 
 ```text
 Test Files  4 passed (4)
      Tests  19 passed (19)
 ```
+
+Código de la suite de aceptación en la revisión del backend `d28a52c`: [cuentas](https://github.com/EcoDrop-Org/AquaSave-Backend/blob/d28a52c/features/cuentas.feature), [riego](https://github.com/EcoDrop-Org/AquaSave-Backend/blob/d28a52c/features/riego.feature) y [definiciones de pasos](https://github.com/EcoDrop-Org/AquaSave-Backend/blob/d28a52c/features/steps/api.mjs).
 
 ##### 7.2.1.5. Execution Evidence for Sprint Review
 
@@ -3663,7 +3750,7 @@ El registro solicita nombre, correo electrónico, contraseña y confirmación. E
 
 **Inicio y estado de la planta**
 
-Inicio reúne la planta activa, su ubicación, la humedad disponible, la temperatura y el rango ideal de la especie, además de los controles de riego. En el caso mostrado, «Albahaca de prueba» figura sin conexión y aparece el aviso de que todavía no se reciben lecturas. El valor 0 % visible no se interpreta como una medición real del sustrato. El mensaje climático identifica que se están mostrando valores estimados.
+Inicio reúne la planta activa, su ubicación, la humedad disponible, la temperatura y el rango ideal de la especie, además de los controles de riego. En el caso mostrado, «Albahaca de prueba» figura sin conexión y aparece el aviso de que todavía no se reciben lecturas. El valor 0 % de la captura no se interpreta como una medición real del sustrato. El mensaje climático identifica que se están mostrando valores estimados.
 
 <p align="center">
   <img src="image/06_Inicio.png" alt="Inicio de AquaSave con planta sin conexión" width="1000">
@@ -3758,6 +3845,8 @@ Los endpoints de cuenta, dispositivos y riego utilizan el token de sesión en `A
 | POST | `/api/edge/devices/{deviceId}/status` | `status` y versión de firmware opcional. | `202`, `device`. |
 | GET | `/api/edge/devices/{deviceId}/commands/pending` | Identificador del dispositivo. | `200`, arreglo `commands`. |
 | POST | `/api/edge/devices/{deviceId}/commands/{commandId}/ack` | Identificadores de dispositivo y comando. | `202`, `command` confirmado por esta interfaz. |
+
+La versión de diciembre también publica contratos para alertas, planes y suscripciones, acceso con Google, recuperación de contraseña, consumo, riegos aplazados y registro de la decisión de recomendación. El [inventario consultado](evidencia/despliegue-2026-12-04.json) conserva las rutas del contrato junto con el resultado de la consulta.
 
 **Servicios implementados que no figuran en el documento OpenAPI revisado**
 
@@ -3893,6 +3982,18 @@ El cuerpo de la respuesta contiene el texto mostrado en la conversación. El cam
 
 ##### 7.2.1.7. Software Deployment Evidence for Sprint Review
 
+**Verificación del 4 de diciembre de 2026, 04:44 h de Lima.**
+
+| Producto | Evidencia de la versión disponible |
+|---|---|
+| [Landing](https://ecodrop-org.github.io/AquaSave-LandingPage/) | La página pública de GitHub Pages respondió HTTP 200. |
+| [Web](https://aquasave-cae9e.web.app/) | Firebase Hosting devolvió HTTP 200 para el documento y para el cliente compilado `main.dart.js`. El [workflow web](https://github.com/EcoDrop-Org/AquaSave-Frontend/actions/runs/47178710543) del commit `764358d` terminó con éxito el 3 de diciembre. |
+| Android | El [workflow de distribución](https://github.com/EcoDrop-Org/AquaSave-Frontend/actions/runs/47178710723) del mismo commit terminó con éxito. La distribución es para testers autorizados en Firebase. |
+| [Backend](https://aquasave-backend.onrender.com/health) | HTTP 200. La respuesta identificó el servicio `aquasave-api`, el entorno `production` y la base de datos `ready`. El contrato OpenAPI también respondió HTTP 200. |
+| [EdgeAPI](https://aquasave-edgeapi.fly.dev/health) | HTTP 200, con `status: ok` y `service: aquasave-edge`. Este endpoint comprueba el proceso HTTP. La conexión del broker y la actuación física requieren una prueba con el kit. |
+
+[Registro de las consultas con hora, URL y resultado](evidencia/despliegue-2026-12-04.json). Las capturas y ejecuciones anteriores se conservan a continuación como historial de TB2.
+
 El despliegue distribuye los productos de AquaSave entre el alojamiento del sitio público, la publicación de las aplicaciones, los servicios del backend y el dispositivo físico. Las aplicaciones consultan la API por HTTPS; la comunicación del kit utiliza HiveMQ Cloud y la EdgeAPI.
 
 **Landing Page — GitHub Pages**
@@ -3946,7 +4047,7 @@ La EdgeAPI se configura como un servicio Node.js desplegado en Fly.io. Actúa co
 - **Punto de salud:** [EdgeAPI /health](https://aquasave-edgeapi.fly.dev/health).
 - **Configuración del servicio:** [Commit de incorporación de la comprobación de salud](https://github.com/EcoDrop-Org/AquaSave-EdgeAPI/commit/9741ecf6c7496f4e110fe1f1900047ecaf24cb9c).
 
-En la comprobación documentada del 6 de noviembre de 2026, el punto de salud respondió HTTP `503`. Este registro describe la disponibilidad observada en esa consulta.
+Como antecedente, en la comprobación documentada del 6 de noviembre de 2026, el punto de salud respondió HTTP `503`. Este registro describe la disponibilidad observada en esa consulta.
 
 **Broker y dispositivo IoT**
 
@@ -3974,15 +4075,24 @@ El equipo EcoDrop utilizó GitHub para registrar e integrar los cambios del info
 
 Durante el Sprint 1 se registraron cambios en los repositorios de la aplicación y de la API. En [AquaSave-Frontend](https://github.com/EcoDrop-Org/AquaSave-Frontend/commits/main/), Steven Mathew Roca Tineo incorporó la [interfaz de conversación del asistente](https://github.com/EcoDrop-Org/AquaSave-Frontend/commit/66467907). En [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend/commits/main/), incorporó los [endpoints del asistente de plantas](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/afd46c07). Ambos cambios permiten rastrear la implementación de la misma funcionalidad en la aplicación y en la API.
 
-<p align="center">
-  <img src="image/sprint1-commits-frontend.png" alt="Historial de commits de AquaSave-Frontend durante el Sprint 1" width="1000">
-</p>
+**Actividad del periodo.** Se contó la autoría de commits que pertenecen al historial de las ramas revisadas, del 26 de octubre al 10 de noviembre de 2026 inclusive, según fecha del commit en Lima. Se excluyeron los merges. El [detalle de los 76 commits](evidencia/commits-sprint-1.csv) incluye repositorio, autor, fecha y enlace a cada cambio.
 
-<p align="center">
-  <img src="image/sprint1-commits-backend.png" alt="Historial de commits de AquaSave-Backend durante el Sprint 1" width="1000">
-</p>
+| Repositorio | Commits del periodo | Autor que figura en Git |
+|---|---:|---|
+| Frontend | 13 | matthewsrt29 |
+| Backend | 17 | matthewsrt29 |
+| Device, EdgeAPI y LandingPage | 0 en cada repositorio | Sin commits en este intervalo |
+| Report | 46 | Luis Gustavo Román Pajuelo |
 
-Los cambios de Landing Page, EdgeAPI y firmware que sirvieron de base se documentan con las fechas originales de sus repositorios. Las capturas de AquaSave-Report que se presentan a continuación complementan esta evidencia con el trabajo de documentación.
+| Integrante | Participación documentada en el sprint |
+|---|---|
+| Steven Mathew Roca Tineo | Código del asistente, recomendaciones y acceso por perfil en frontend y backend. Los cambios del asistente enlazados arriba permiten seguir el recorrido entre cliente y API. |
+| Luis Gustavo Román Pajuelo | Evidencias de implementación, ajustes del diseño y consolidación del informe. El historial registra 46 commits de documentación. |
+| Maylhy Olinda Gutiérrez Condo | El backlog le asigna revisión de Inicio, lecturas, historial y contenidos de la landing. Falta evidencia individual de ejecución en código para el periodo. |
+| Sandra Paula Luyo Correa | El backlog le asigna plantas, vinculación, perfil, análisis y trazabilidad. Falta evidencia individual de ejecución en código para el periodo. |
+| Luis Piero Rodríguez Rodríguez | El backlog le asigna autenticación, autorización y consulta al asistente. Falta evidencia individual de ejecución en código para el periodo. |
+
+La asignación de una tarea acredita planificación. Para documentar una contribución sin commit propio se necesita una revisión de PR, una tarea cerrada con evidencia, un registro de trabajo en pareja o una validación atribuible. Las capturas históricas que siguen corresponden a AquaSave-Report.
 
 La primera captura muestra el resumen de actividad de GitHub Pulse: se registraron contribuciones de cinco autores y se integraron dos solicitudes de cambio.
 
@@ -4252,6 +4362,8 @@ La dificultad no impidió continuar el recorrido, pero generó incertidumbre sob
   <img src="image/H1_Inicio_sin_lecturas.png" alt="Inicio de AquaSave con humedad de 0 %, estado Sin conexión y aviso de ausencia de lecturas" width="1000">
 </p>
 
+*La figura ilustra el mismo estado sin conexión en «Romero de prueba». La observación de Santiago corresponde a «Albahaca de prueba».*
+
 *Figura 1. Presentación del valor de humedad junto al estado de conexión y al aviso de ausencia de lecturas.*
 
 **Recomendación de Ingeniería:**
@@ -4348,7 +4460,7 @@ El material audiovisual disponible se incluye como presentación general del pro
 
 4. El perfil principiante o experto adapta el nivel de detalle de la orientación. Las recomendaciones consideran la especie, la humedad registrada y el pronóstico disponible. El asistente aprovecha el contexto de las plantas de la cuenta y, cuando Gemini no devuelve una respuesta utilizable, el sistema puede ofrecer orientación local.
 
-5. En la comprobación local del backend se aprobaron 19 pruebas y se completaron la verificación de tipos y la compilación. Estas comprobaciones respaldan los comportamientos cubiertos por las pruebas. Las entrevistas aportan evidencia complementaria sobre la experiencia de uso, y la ejecución física del riego debe comprobarse por separado con el kit conectado.
+5. La comprobación del 4 de diciembre aprobó 61 pruebas de backend y nueve escenarios de aceptación con 39 pasos. Se completaron la verificación de tipos y la compilación. Estas comprobaciones respaldan los comportamientos cubiertos por las pruebas. Las entrevistas aportan evidencia complementaria sobre la experiencia de uso, y la ejecución física del riego debe comprobarse por separado con el kit conectado.
 
 6. Los registros de eventos y consumo permiten hacer seguimiento al uso del agua, pero todavía no demuestran un ahorro frente a una línea base. Para estimarlo, se requiere comparar catorce días de referencia con catorce días de uso bajo condiciones y métodos de medición comparables.
 
@@ -4374,7 +4486,7 @@ El video presenta cómo trabajó el equipo EcoDrop en AquaSave y qué aprendió 
 | 00:00:00 – 00:00:05 | Apertura del video. |
 | 00:00:05 – 00:02:11 | Intervención de Maylhy Olinda Gutiérrez Condo. |
 | 00:02:11 – 00:04:00 | Intervención de Steven Mathew Roca Tineo. |
-| 00:04:00 – 00:05:04 | Intervención de Sandra Paula Luyo Correo. |
+| 00:04:00 – 00:05:04 | Intervención de Sandra Paula Luyo Correa. |
 | 00:05:04 – 00:06:41 | Intervención de Luis Piero Rodríguez Rodríguez. |
 | 00:06:41 – 00:07:54 | Intervención de Luis Gustavo Román Pajuelo. |
 

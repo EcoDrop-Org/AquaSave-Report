@@ -1,0 +1,99 @@
+[
+  {
+    "componente": "Landing",
+    "hora_Lima": "2026-12-04T04:44:22-05:00",
+    "url": "https://ecodrop-org.github.io/AquaSave-LandingPage/",
+    "http": 200,
+    "tipo": "text/html; charset=utf-8"
+  },
+  {
+    "componente": "Web",
+    "hora_Lima": "2026-12-04T04:44:22-05:00",
+    "url": "https://aquasave-cae9e.web.app/",
+    "http": 200,
+    "tipo": "text/html; charset=utf-8"
+  },
+  {
+    "componente": "Flutter JS",
+    "hora_Lima": "2026-12-04T04:44:22-05:00",
+    "url": "https://aquasave-cae9e.web.app/main.dart.js",
+    "http": 200,
+    "tipo": "text/javascript; charset=utf-8"
+  },
+  {
+    "componente": "Backend",
+    "hora_Lima": "2026-12-04T04:44:22-05:00",
+    "url": "https://aquasave-backend.onrender.com/health",
+    "http": 200,
+    "tipo": "application/json; charset=utf-8",
+    "respuesta": "{\"status\":\"ok\",\"service\":\"aquasave-api\",\"environment\":\"production\",\"database\":\"ready\"}"
+  },
+  {
+    "componente": "OpenAPI",
+    "hora_Lima": "2026-12-04T04:44:22-05:00",
+    "url": "https://aquasave-backend.onrender.com/api/openapi.json",
+    "http": 200,
+    "tipo": "application/json; charset=utf-8",
+    "rutas": [
+      "/health",
+      "/api/auth/register",
+      "/api/auth/login",
+      "/api/auth/me",
+      "/api/auth/logout",
+      "/api/devices",
+      "/api/devices/{deviceId}",
+      "/api/weather/forecast",
+      "/api/irrigation/devices/{deviceId}/recommendation",
+      "/api/irrigation/devices/{deviceId}/state",
+      "/api/irrigation/devices/{deviceId}/start",
+      "/api/irrigation/devices/{deviceId}/stop",
+      "/api/irrigation/devices/{deviceId}/events",
+      "/api/alerts",
+      "/api/alerts/devices/{deviceId}",
+      "/api/alerts/{alertId}/resolve",
+      "/api/plans",
+      "/api/plans/subscription",
+      "/api/auth/google",
+      "/api/auth/providers",
+      "/api/auth/forgot-password",
+      "/api/auth/reset-password",
+      "/api/irrigation/devices/{deviceId}/consumption",
+      "/api/irrigation/devices/{deviceId}/skipped",
+      "/api/irrigation/devices/{deviceId}/recommendation/decision",
+      "/api/edge/devices/{deviceId}/telemetry",
+      "/api/edge/devices/{deviceId}/status",
+      "/api/edge/devices/{deviceId}/commands/pending",
+      "/api/edge/devices/{deviceId}/commands/{commandId}/ack"
+    ]
+  },
+  {
+    "componente": "EdgeAPI",
+    "hora_Lima": "2026-12-04T04:44:22-05:00",
+    "url": "https://aquasave-edgeapi.fly.dev/health",
+    "http": 200,
+    "tipo": "application/json",
+    "respuesta": "{\"status\":\"ok\",\"service\":\"aquasave-edge\"}"
+  },
+  {
+    "componente": "CI Web",
+    "hora_Lima": "2026-12-04T04:44:22-05:00",
+    "url": "https://api.github.com/repos/EcoDrop-Org/AquaSave-Frontend/actions/runs/47178710543",
+    "http": 200,
+    "tipo": "application/json; charset=utf-8",
+    "conclusion": "success",
+    "head_sha": "764358d2d5da80af68c8dcd9a759b15d08e6375c",
+    "updated_at": "2026-12-03T18:54:42Z",
+    "html_url": "https://github.com/EcoDrop-Org/AquaSave-Frontend/actions/runs/47178710543"
+  },
+  {
+    "componente": "CI Android",
+    "hora_Lima": "2026-12-04T04:44:22-05:00",
+    "url": "https://api.github.com/repos/EcoDrop-Org/AquaSave-Frontend/actions/runs/47178710723",
+    "http": 200,
+    "tipo": "application/json; charset=utf-8",
+    "conclusion": "success",
+    "head_sha": "764358d2d5da80af68c8dcd9a759b15d08e6375c",
+    "updated_at": "2026-12-03T18:57:58Z",
+    "html_url": "https://github.com/EcoDrop-Org/AquaSave-Frontend/actions/runs/47178710723"
+  }
+]
