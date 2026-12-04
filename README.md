@@ -3320,26 +3320,25 @@ Los recorridos se organizan según los objetivos de usuario documentados para la
 
 **Prototipo web · Acceder y consultar una planta**
 
-Tras iniciar sesión, el usuario abre Mis plantas desde el menú lateral. Desde el mismo menú puede acceder al Asistente, Análisis e Historial. [Video del prototipo web](https://github.com/EcoDrop-Org/AquaSave-Report/raw/refs/heads/main/image/prototipo-web.mp4) · [Prototipo web en Figma](https://www.figma.com/proto/pZztbeAUfk1x363ScNolMg/AquaSave?page-id=0-1&node-id=224-2575&scaling=scale-down).
+Tras iniciar sesión, el usuario abre Mis plantas desde el menú lateral. Desde el mismo menú puede acceder al Asistente, Análisis e Historial. [Video del prototipo web en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202314513_upc_edu_pe/IQB2Bv3P8ReWS4hB7Z8c09z6AY-X1WtBPfLeByYr99JO0Lg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=D9DhcV) · [Prototipo web en Figma](https://www.figma.com/proto/pZztbeAUfk1x363ScNolMg/AquaSave?page-id=0-1&node-id=224-2575&scaling=scale-down).
 
 <p align="center">
-  <img src="image/prototipo-web.png" alt="Captura del prototipo web en Mis plantas, con la ficha de Albahaca de prueba y la opción Agregar planta." width="850">
+  <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202314513_upc_edu_pe/IQB2Bv3P8ReWS4hB7Z8c09z6AY-X1WtBPfLeByYr99JO0Lg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=D9DhcV">
+    <img src="image/prototipo-web-video.png" alt="Captura del video del prototipo web en Mis plantas, con el formulario Editar planta y la ubicación confirmada." width="850">
+  </a>
 </p>
 
 **Prototipo móvil · Consultar al asistente**
 
-En el prototipo móvil, el usuario abre el Asistente, selecciona su albahaca y escribe una pregunta. La pantalla muestra la espera y, después, la respuesta sobre el cuidado de la planta. [Video del prototipo móvil](https://github.com/EcoDrop-Org/AquaSave-Report/raw/refs/heads/main/image/prototipo-movil.mp4) · [Prototipo móvil en Figma](https://www.figma.com/proto/pZztbeAUfk1x363ScNolMg/AquaSave?page-id=329-5693&node-id=329-14868&scaling=scale-down).
+En el prototipo móvil, el usuario abre el Asistente, selecciona su albahaca y escribe una pregunta. La pantalla muestra la espera y, después, la respuesta sobre el cuidado de la planta. [Video del prototipo móvil en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202314513_upc_edu_pe/IQDETu_mvdzwRq24T4Altxk9AUj2mcmjIAcsO1d6SfhUxUo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=PdE6Va) · [Prototipo móvil en Figma](https://www.figma.com/proto/pZztbeAUfk1x363ScNolMg/AquaSave?page-id=329-5693&node-id=329-14868&scaling=scale-down).
 
 <p align="center">
-  <img src="image/prototipo-movil.png" alt="Captura vertical del prototipo móvil con la conversación de ejemplo sobre el cuidado de la planta." width="250">
+  <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202314513_upc_edu_pe/IQDETu_mvdzwRq24T4Altxk9AUj2mcmjIAcsO1d6SfhUxUo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=PdE6Va">
+    <img src="image/prototipo-movil-video.png" alt="Captura del video del prototipo móvil en la pantalla de inicio de sesión Bienvenido de vuelta." width="850">
+  </a>
 </p>
 
 [Recorrido conjunto de los prototipos web y móvil](https://bit.ly/48cM7Hr).
-
-**Videos de los prototipos en Microsoft Stream**
-
-- [Video del prototipo 1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202314513_upc_edu_pe/IQDETu_mvdzwRq24T4Altxk9AUj2mcmjIAcsO1d6SfhUxUo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=PdE6Va)
-- [Video del prototipo 2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202314513_upc_edu_pe/IQB2Bv3P8ReWS4hB7Z8c09z6AY-X1WtBPfLeByYr99JO0Lg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=D9DhcV)
 
 
 **Recursos de diseño y navegación**
