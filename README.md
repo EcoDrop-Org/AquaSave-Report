@@ -4101,7 +4101,7 @@ El segundo sprint amplió lo que una persona puede hacer después de registrar s
 
 ##### 7.2.2.1. Sprint Planning 2
 
-El Sprint 2 se desarrolló del 23 de noviembre al 3 de diciembre de 2026. El domingo 29 de noviembre, a las 4:00 p. m., los cinco integrantes de EcoDrop se reunieron por Discord para revisar el avance y coordinar el trabajo restante para la entrega TF1.
+El Sprint 2 se desarrolló del 23 de noviembre al 4 de diciembre de 2026. El domingo 29 de noviembre, a las 4:00 p. m., los cinco integrantes de EcoDrop se reunieron por Discord para revisar el avance y coordinar las tareas de la entrega TF1.
 
 El objetivo de este sprint fue completar los recorridos que faltaban en esa versión: acceder con Google o recuperar la contraseña, consultar alertas, entender por qué se omitió un riego, comparar el consumo entre periodos y gestionar el plan de la cuenta. También se incorporaron mejoras a recorridos existentes, como elegir una planta por su fotografía cuando el usuario no reconoce el nombre de la especie.
 
@@ -4116,7 +4116,7 @@ El objetivo de este sprint fue completar los recorridos que faltaban en esa vers
 | Meeting type | Revisión de la planificación del Sprint 2 para la entrega TF1. |
 | Sprint 1 Review Summary | La primera versión integró el acceso a la aplicación, el registro de plantas, la consulta de lecturas, las recomendaciones y el asistente. Las entrevistas mostraron que la orientación era útil, pero también que algunos usuarios tenían dificultades para reconocer la especie y para distinguir la falta de datos de un valor real. |
 | Sprint 1 Retrospective Summary | Las capturas y los recorridos guiados ayudaron a explicar el funcionamiento de la aplicación. A partir de la retroalimentación de TB2, se identificó la necesidad de acompañar la evidencia visual con pruebas de aceptación automatizadas, registros recientes de despliegue y enlaces a los cambios realizados en los repositorios de código. |
-| Sprint period | Del 23/11/2026 al 3/12/2026 |
+| Sprint period | Del 23/11/2026 al 4/12/2026 |
 | **Sprint Goal & User Stories** | **Objetivo y alcance** |
 | Sprint 2 Goal | Completar las funciones de acceso, monitoreo y gestión de AquaSave para que el usuario pueda recuperar el acceso a su cuenta, reconocer su planta, interpretar alertas y omisiones de riego, comparar el consumo disponible y gestionar su plan. |
 | Goal measurement | Evaluar seis recorridos: acceso y perfil; registro de una planta por foto; consulta de alertas; revisión de consumo y riegos omitidos; aceptación o descarte de una recomendación; y consulta y cambio de plan. Cada recorrido se contrasta con la interfaz, la respuesta de la API o la prueba correspondiente. |
@@ -4179,6 +4179,7 @@ El Sprint Backlog reúne las historias seleccionadas para completar AquaSave en 
 - Las alertas, los ciclos omitidos y el consumo corresponden a la cuenta y a la planta consultadas.
 - Consultar una recomendación o conversar con el asistente no inicia el riego. Cuando el usuario acepta expresamente una recomendación que solicita agua, la aplicación informa si se inició el flujo correspondiente.
 - Los resultados de las pruebas, las respuestas de la API y la publicación de los productos se respaldan con las evidencias del sprint. La disponibilidad de un servicio HTTP se distingue de la ejecución física de la bomba.
+  
 ##### 7.2.2.3. Development Evidence for Sprint Review
 
 Los cambios funcionales se concentran en la API y en el cliente Flutter que usan web y Android. La tabla relaciona los commits con el comportamiento que cambió. Las fechas corresponden a Lima y la rama indica dónde se verificó el cambio integrado.
@@ -4424,7 +4425,7 @@ AquaSave mantiene la landing en GitHub Pages, el cliente web en Firebase Hosting
 
 La incorporación de las funciones se puede seguir entre los repositorios. Por ejemplo, el catálogo de planes se implementó en el backend y el cliente añadió la pantalla que lo consulta. En el caso de la selección de plantas, el backend entrega candidatos con foto y el cliente permite elegir uno antes de continuar el registro.
 
-Para distinguir la implementación de diciembre de las correcciones anteriores de TB2, la siguiente fotografía de actividad abarca **del 1 al 4 de diciembre de 2026, hora de Lima**, hasta las revisiones indicadas. Se contaron commits sin fusiones alcanzables desde la rama consultada. El intervalo de análisis no sustituye las fechas oficiales del planning.
+Entre el 23 de noviembre y el 4 de diciembre de 2026, el equipo registró 37 commits sin contar fusiones: 13 en AquaSave-Backend, 12 en AquaSave-Frontend y 12 en AquaSave-Report. Los repositorios de LandingPage, EdgeAPI y Device no registraron commits en las ramas consultadas durante ese periodo.
 
 | Repositorio | Rama y corte | Commits sin fusiones | Autoría observable |
 | --- | --- | --- | --- |
