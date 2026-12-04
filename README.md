@@ -322,6 +322,17 @@ Los analíticos y el historial se interpretan junto con los aportes documentados
             <a href="#7217-software-deployment-evidence-for-sprint-review">7.2.1.7. Software Deployment Evidence for Sprint Review</a><br>
             <a href="#7218-team-collaboration-insights-during-sprint">7.2.1.8. Team Collaboration Insights during Sprint</a><br>
         </ul>
+        <a href="#722-sprint-2">7.2.2. Sprint 2</a><br>
+        <ul>
+            <a href="#7211-sprint-planning-1">7.2.2.1. Sprint Planning 2</a><br>
+            <a href="#7212-sprint-backlog-1">7.2.2.2. Sprint Backlog 2</a><br>
+            <a href="#7213-development-evidence-for-sprint-review">7.2.2.3. Development Evidence for Sprint Review</a><br>
+            <a href="#7214-testing-suite-evidence-for-sprint-review">7.2.2.4. Testing Suite Evidence for Sprint Review</a><br>
+            <a href="#7215-execution-evidence-for-sprint-review">7.2.2.5. Execution Evidence for Sprint Review</a><br>
+            <a href="#7216-services-documentation-evidence-for-sprint-review">7.2.2.6. Services Documentation Evidence for Sprint Review</a><br>
+            <a href="#7217-software-deployment-evidence-for-sprint-review">7.2.2.7. Software Deployment Evidence for Sprint Review</a><br>
+            <a href="#7218-team-collaboration-insights-during-sprint">7.2.2.8. Team Collaboration Insights during Sprint</a><br>
+        </ul>
     </ul>
     <a href="#73-validation-interviews">7.3. Validation Interviews</a><br>
     <ul>
@@ -4083,6 +4094,362 @@ La segunda captura muestra las cinco cuentas del equipo en la vista Contributors
 
 
 Los cambios del informe durante el Sprint 1 quedaron registrados en la rama develop del repositorio AquaSave-Report.
+
+#### 7.2.2. Sprint 2
+
+El segundo sprint amplió lo que una persona puede hacer después de registrar sus plantas. En la entrega anterior podía consultar las lecturas y recibir orientación; en este incremento puede revisar alertas, entender por qué se omitió un riego y comparar periodos de consumo cuando hay datos suficientes. También se añadieron el acceso con Google, la recuperación de contraseña en el prototipo, los planes de servicio y la selección de una planta por fotografía al registrarla fuera del catálogo.
+
+##### 7.2.2.1. Sprint Planning 2
+
+El Sprint 2 se desarrolló del 23 de noviembre al 3 de diciembre de 2026. El domingo 29 de noviembre, a las 4:00 p. m., los cinco integrantes de EcoDrop se reunieron por Discord para revisar el avance y coordinar el trabajo restante para la entrega TF1.
+
+El objetivo de este sprint fue completar los recorridos que faltaban en esa versión: acceder con Google o recuperar la contraseña, consultar alertas, entender por qué se omitió un riego, comparar el consumo entre periodos y gestionar el plan de la cuenta. También se incorporaron mejoras a recorridos existentes, como elegir una planta por su fotografía cuando el usuario no reconoce el nombre de la especie.
+
+| Sprint # | Sprint 2 |
+| :--- | :--- |
+| **Sprint Planning Background** | **Registro de la planificación del segundo sprint** |
+| Date | 2026-11-29. |
+| Time | 04:00 p. m., hora de Lima. |
+| Location | Reunión virtual mediante llamada de voz en Discord. |
+| Prepared By | Román Pajuelo, Luis Gustavo. |
+| Attendees (to planning meeting) | Gutiérrez Condo, Maylhy Olinda; Roca Tineo, Steven Mathew; Luyo Correo, Sandra Paula; Rodríguez Rodríguez, Luis Piero; Román Pajuelo, Luis Gustavo. |
+| Meeting type | Revisión de la planificación del Sprint 2 para la entrega TF1. |
+| Sprint 1 Review Summary | La primera versión integró el acceso a la aplicación, el registro de plantas, la consulta de lecturas, las recomendaciones y el asistente. Las entrevistas mostraron que la orientación era útil, pero también que algunos usuarios tenían dificultades para reconocer la especie y para distinguir la falta de datos de un valor real. |
+| Sprint 1 Retrospective Summary | Las capturas y los recorridos guiados ayudaron a explicar el funcionamiento de la aplicación. A partir de la retroalimentación de TB2, se identificó la necesidad de acompañar la evidencia visual con pruebas de aceptación automatizadas, registros recientes de despliegue y enlaces a los cambios realizados en los repositorios de código. |
+| Sprint period | Del 23/11/2026 al 3/12/2026 |
+| **Sprint Goal & User Stories** | **Objetivo y alcance** |
+| Sprint 2 Goal | Completar las funciones de acceso, monitoreo y gestión de AquaSave para que el usuario pueda recuperar el acceso a su cuenta, reconocer su planta, interpretar alertas y omisiones de riego, comparar el consumo disponible y gestionar su plan. |
+| Goal measurement | Evaluar seis recorridos: acceso y perfil; registro de una planta por foto; consulta de alertas; revisión de consumo y riegos omitidos; aceptación o descarte de una recomendación; y consulta y cambio de plan. Cada recorrido se contrasta con la interfaz, la respuesta de la API o la prueba correspondiente. |
+| Sprint 2 Velocity | 52 Story Points como capacidad objetivo del sprint. |
+| Sum of Story Points | 52 Story Points distribuidos en 14 historias de usuario. Se incluyen, además, cinco tareas de mejora y verificación sin volver a sumar los puntos de historias del Sprint 1. |
+| Team capacity | 140 horas-persona de capacidad de referencia: cinco integrantes con 28 horas cada uno |
+| Task estimation | 115 horas-persona distribuidas en 19 tareas y 25 horas de margen para coordinación, integración y revisión. |
+
+**Distribución estimada del trabajo**
+
+| Integrante | Capacidad de referencia | Esfuerzo planificado | Margen |
+| :--- | :---: | :---: | :---: |
+| Gutiérrez Condo, Maylhy Olinda | 28 h | 20 h | 8 h |
+| Roca Tineo, Steven Mathew | 28 h | 22 h | 6 h |
+| Luyo Correo, Sandra Paula | 28 h | 27 h | 1 h |
+| Rodríguez Rodríguez, Luis Piero | 28 h | 23 h | 5 h |
+| Román Pajuelo, Luis Gustavo | 28 h | 23 h | 5 h |
+| **Total** | **140 h** | **115 h** | **25 h** |
+
+Los Story Points expresan el tamaño relativo de las historias según el Product Backlog de la sección 3.4. Las horas corresponden al esfuerzo estimado para cada tarea. El responsable asignado da seguimiento a la tarea y revisa su resultado; la autoría de los cambios de código se documenta por separado en las evidencias de desarrollo y colaboración.
+
+##### 7.2.2.2. Sprint Backlog 2
+
+El Sprint Backlog reúne las historias seleccionadas para completar AquaSave en la entrega final. A diferencia del Sprint 1, que estableció los recorridos principales de la aplicación, el Sprint 2 se concentró en las decisiones que el usuario toma después de registrar su planta: cómo interpretar una alerta, cuándo corresponde aplazar un riego y qué puede concluir sobre el consumo si todavía no existe suficiente historial.
+
+**Tablero de trabajo:** [AquaSave en Trello](https://trello.com/b/tQbBo5rs).
+
+<p align="center">
+  <img src="image/tf1-s2-backlog.png" alt="Tablero de AquaSave con las historias y tareas del Sprint 2" width="1000">
+</p>
+
+**User Stories y Work Items / Tasks**
+
+| User Story ID y título | SP | Task ID | Tarea y descripción | Horas | Responsable de planificación | Estado de la evidencia |
+| :--- | :---: | :--- | :--- | :---: | :--- | :--- |
+| **US03 — Iniciar sesión con cuenta de Google** | 5 | S2-T01 | **Acceso con Google.** Integrar el botón de acceso en el cliente y la validación de la identidad en el backend. | 8 | Luis Piero Rodríguez Rodríguez | Implementado en cliente y API. |
+| **US04 — Recuperar contraseña olvidada** | 3 | S2-T02 | **Recuperación de acceso.** Permitir que el usuario solicite un código de un solo uso y establezca una nueva contraseña. La versión académica presenta el código en el flujo de recuperación. | 6 | Luis Piero Rodríguez Rodríguez | Implementado en cliente y API. |
+| **US16 — Programar evaluaciones de riego** | 5 | S2-T03 | **Evaluación del horario.** Comprobar que exista telemetría reciente antes de ejecutar un riego programado y registrar el motivo cuando se omite. | 8 | Steven Mathew Roca Tineo | Implementado en el programador de riego. |
+| **US18 — Considerar lluvia para plantas expuestas** | 5 | S2-T04 | **Aplazamiento por lluvia.** Evaluar el pronóstico vigente antes de aplazar un riego. Un pronóstico vencido o estimado no justifica el aplazamiento. | 8 | Steven Mathew Roca Tineo | Implementado y probado mediante reglas de dominio. |
+| **US19 — Configurar la consideración de lluvia** | 3 | S2-T05 | **Exposición de la planta.** Permitir que el usuario indique si su planta recibe lluvia, para diferenciar una maceta al aire libre de una protegida. | 4 | Sandra Paula Luyo Correo | Implementado en cliente y API. |
+| **US20 — Recibir alerta de humedad baja** | 3 | S2-T06 | **Alerta por suelo seco.** Generar un aviso cuando una lectura válida se encuentre por debajo del límite de humedad, evitando repetir el mismo aviso sin un cambio relevante. | 5 | Maylhy Olinda Gutiérrez Condo | Implementado y probado mediante reglas de alerta. |
+| **US21 — Recibir alerta de humedad excesiva** | 3 | S2-T07 | **Alerta por exceso de humedad.** Distinguir una lectura superior al límite de un fallo del sensor, para no informar que el suelo está saturado cuando la lectura es inválida. | 5 | Maylhy Olinda Gutiérrez Condo | Implementado y probado mediante reglas de alerta. |
+| **US22 — Recibir alerta de temperatura extrema** | 3 | S2-T08 | **Alerta ambiental.** Evaluar temperaturas fuera del rango configurado únicamente cuando exista una lectura válida. | 5 | Maylhy Olinda Gutiérrez Condo | Implementado y probado mediante reglas de alerta. |
+| **US23 — Conocer riegos omitidos por las condiciones** | 3 | S2-T09 | **Motivos de omisión.** Conservar la causa de cada ciclo omitido y presentar un resumen separado de los riegos ejecutados. | 6 | Luis Gustavo Román Pajuelo | Implementado en cliente y API. |
+| **US29 — Consultar alertas recientes** | 3 | S2-T10 | **Consulta de avisos.** Mostrar las alertas de la cuenta, filtrar las abiertas y permitir que el usuario marque una alerta como atendida. | 5 | Maylhy Olinda Gutiérrez Condo | Implementado; consulta comprobada en la API. |
+| **US11 — Consultar el método de cálculo del consumo** | 3 | S2-T11 | **Interpretación del volumen.** Identificar cuándo el volumen es estimado y mostrar «No disponible» si faltan datos para calcularlo. | 6 | Sandra Paula Luyo Correo | Implementado y probado con y sin datos de consumo. |
+| **US26 — Comparar consumo con una línea base** | 5 | S2-T12 | **Comparación entre periodos.** Contrastar el consumo con el periodo anterior de igual duración e indicar cuándo el historial es insuficiente. | 8 | Sandra Paula Luyo Correo | Implementado y probado mediante reglas de comparación. |
+| **US40 — Consultar planes de servicio** | 3 | S2-T13 | **Catálogo de planes.** Presentar los planes Gratuito, Cuidado y Huerto con sus precios, vigencias y prestaciones. | 5 | Luis Gustavo Román Pajuelo | Catálogo comprobado en la API publicada. |
+| **US41 — Gestionar la suscripción del servicio** | 5 | S2-T14 | **Gestión del plan.** Consultar el plan vigente, activar una suscripción académica y regresar a Gratuito al cancelar, sin modificar los dispositivos de la cuenta. | 6 | Steven Mathew Roca Tineo | Activación y cancelación comprobadas en la API local. |
+| **Ampliación de US08 — Actualizar mis datos personales** | — | S2-T15 | **Edición del perfil.** Permitir el cambio entre Principiante y Experto y adaptar las opciones de contraseña al tipo de cuenta. | 4 | Sandra Paula Luyo Correo | Cambio de perfil comprobado en la API local. |
+| **Ampliación de US31 — Alta de planta y dispositivo** | — | S2-T16 | **Selección por fotografía.** Al elegir «Otra planta», buscar candidatos por nombre y permitir que el usuario seleccione la imagen que más se parece a su planta. | 5 | Sandra Paula Luyo Correo | Implementado en el selector y en el servicio de búsqueda. |
+| **Ampliación de US34 — Consultar una recomendación de riego** | — | S2-T17 | **Decisión sobre la recomendación.** Registrar si el usuario acepta o descarta la orientación y comunicar si su aceptación dio inicio al flujo de riego. | 5 | Luis Gustavo Román Pajuelo | Implementado en cliente y API. |
+| **Tarea técnica — Pruebas de aceptación** | — | S2-T18 | **Automatización de recorridos.** Incorporar archivos Gherkin y sus Steps para comprobar acceso, aislamiento entre cuentas, telemetría y solicitudes de riego. | 9 | Luis Piero Rodríguez Rodríguez | Ejecutado: 9 escenarios y 39 pasos aprobados. |
+| **Tarea técnica — Servicios y despliegue** | — | S2-T19 | **Verificación de la entrega.** Contrastar los servicios implementados con OpenAPI y recopilar evidencias de Render, Firebase y el punto de salud de la EdgeAPI. | 7 | Luis Gustavo Román Pajuelo | Despliegues y respuestas HTTP verificados. |
+| **Total: 14 historias y 5 tareas complementarias** | **52** | **19 tareas** | **Alcance del Sprint 2** | **115** | **5 integrantes** | **Evidencias en 7.2.2.3 a 7.2.2.8.** |
+
+**Criterios de revisión y cierre**
+
+- El usuario puede distinguir una lectura válida de un fallo del sensor y un consumo estimado de un periodo sin datos suficientes.
+- Las alertas, los ciclos omitidos y el consumo corresponden a la cuenta y a la planta consultadas.
+- Consultar una recomendación o conversar con el asistente no inicia el riego. Cuando el usuario acepta expresamente una recomendación que solicita agua, la aplicación informa si se inició el flujo correspondiente.
+- Los resultados de las pruebas, las respuestas de la API y la publicación de los productos se respaldan con las evidencias del sprint. La disponibilidad de un servicio HTTP se distingue de la ejecución física de la bomba.
+##### 7.2.2.3. Development Evidence for Sprint Review
+
+Los cambios funcionales se concentran en la API y en el cliente Flutter que usan web y Android. La tabla relaciona los commits con el comportamiento que cambió. Las fechas corresponden a Lima y la rama indica dónde se verificó el cambio integrado.
+
+| Repositorio | Rama de consulta | Commit | Commit Message | Contenido del cambio (resumen) | Fecha y hora de Lima |
+| --- | --- | --- | --- | --- | --- |
+| [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend) | main | [`5956b2f`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/5956b2f97a00b54239152313b284d28b8e644314) | feat(devices): accept the soil sensor health flag from the edge | Conserva el indicador de salud del sensor de suelo recibido desde la EdgeAPI. | 01/12/2026 18:17 |
+| [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend) | main | [`334ca01`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/334ca011cba36b129d8e918774ec5da7de99264a) | feat(auth): sign in with Google and reset a forgotten password | Incorpora los flujos de Google y recuperación. La versión académica no envía correo. | 01/12/2026 19:10 |
+| [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend) | main | [`f94a250`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/f94a25040c1218a1a77628cd413982c0b599552c) | feat(alerts): raise and list monitoring alerts from telemetry | Evalúa alertas a partir de la telemetría y permite consultarlas por cuenta o dispositivo. | 01/12/2026 19:01 |
+| [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend) | main | [`a43f65a`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/a43f65a04b26681e593e6b8f4339aba5dcd11b5c) | feat(irrigation): skip reasons, rain deferral, estimated consumption | Registra omisiones, considera exposición a lluvia y calcula consumo y comparación. | 01/12/2026 19:07 |
+| [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend) | main | [`d83bd34`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/d83bd34a756748abfaa28aa1a1d518758781b863) | feat(irrigation): require a trustworthy device clock before watering | Condiciona la evaluación programada a telemetría reciente y amplía OpenAPI. | 01/12/2026 19:13 |
+| [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend) | main | [`43738e7`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/43738e78c9764a5dbc26a772059fd059449b8896) | fix(irrigation): accept the real recommendation levels when deciding | Al aceptar una recomendación, reconoce el nivel act; si el inicio falla, conserva la decisión. | 01/12/2026 19:32 |
+| [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend) | main | [`09cc4a7`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/09cc4a77bf37d2c106ebc7b30d96b34b8c13e4c8) | feat(plans): publish service plans and manage a subscription | Publica tres planes y gestiona el estado de una suscripción sin pasarela de pago. | 01/12/2026 19:12 |
+| [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend) | main | [`e8239bb`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/e8239bb9a3cd636fa95fdaa15a68577fb8f87879) | feat(auth): let the account owner change their profile type | Permite modificar el tipo de perfil de la cuenta. | 01/12/2026 21:51 |
+| [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend) | main | [`135a0f0`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/135a0f02d856a1c6f3bd1c37cfc6d5d4e3086400) | feat(auth): tell the app whether the account has a password | Expone hasPassword para que la interfaz presente las opciones pertinentes. | 02/12/2026 00:07 |
+| [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend) | main | [`42de39c`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/42de39cb0f8a2d3574e3d22bf1f011a7202e808d) | feat(irrigation): suggest plants with photos for manual entry | Busca candidatos con foto y prioriza especies al registrar fuera del catálogo. | 02/12/2026 23:45 |
+| [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend) | main | [`dcfe8db`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/dcfe8dbf61c9260fb27faa1a58187adaf0eadbae) | fix(irrigation): always return plant options to choose a photo from | Ante búsquedas sin coincidencia exacta, intenta por palabras y plantas comunes. | 03/12/2026 13:45 |
+| [AquaSave-Frontend](https://github.com/EcoDrop-Org/AquaSave-Frontend) | main | [`f2e61a9`](https://github.com/EcoDrop-Org/AquaSave-Frontend/commit/f2e61a90e708c09945217df39adc34b78218d737) | feat(app): add alerts, plans, Google sign-in and password recovery | Añade pantallas de acceso con Google, recuperación, alertas y planes. | 01/12/2026 19:23 |
+| [AquaSave-Frontend](https://github.com/EcoDrop-Org/AquaSave-Frontend) | main | [`f56313c`](https://github.com/EcoDrop-Org/AquaSave-Frontend/commit/f56313c55b7db0e9afdb24ccfdc9906ed9c4ff8e) | feat(app): show consumption, skipped cycles, rain exposure and decisions | Presenta consumo, omisiones, exposición a lluvia y decisión de la recomendación. | 01/12/2026 19:32 |
+| [AquaSave-Frontend](https://github.com/EcoDrop-Org/AquaSave-Frontend) | main | [`d2aaea4`](https://github.com/EcoDrop-Org/AquaSave-Frontend/commit/d2aaea40369f6d4bff1a4c02f15610006b1d0b83) | fix(auth): use Google's own button on web, where authenticate() throws | Utiliza el botón de Google apropiado en web y fija la versión de Flutter para las compilaciones. | 01/12/2026 21:24 |
+| [AquaSave-Frontend](https://github.com/EcoDrop-Org/AquaSave-Frontend) | main | [`81d0cb1`](https://github.com/EcoDrop-Org/AquaSave-Frontend/commit/81d0cb1d705076d9d78c4fbdf324156d3df955a3) | feat(profile): hide the password form on Google accounts, edit the type | Permite editar el nivel del perfil y adapta la sección de contraseña. | 02/12/2026 00:07 |
+| [AquaSave-Frontend](https://github.com/EcoDrop-Org/AquaSave-Frontend) | main | [`890894c`](https://github.com/EcoDrop-Org/AquaSave-Frontend/commit/890894c614bb9cef45b4da7c09e0ee23416fe008) | feat(plants,plans): pick a plant by photo, lay plans out for web | Integra la selección por foto y adapta las tarjetas de planes a escritorio y móvil. | 02/12/2026 23:49 |
+| [AquaSave-Frontend](https://github.com/EcoDrop-Org/AquaSave-Frontend) | main | [`764358d`](https://github.com/EcoDrop-Org/AquaSave-Frontend/commit/764358d2d5da80af68c8dcd9a759b15d08e6375c) | fix(plants): reword the photo picker now that options always come back | Aclara qué elegir si las fotos son aproximadas y cómo reintentar ante un fallo de conexión. | 03/12/2026 13:45 |
+
+##### 7.2.2.4. Testing Suite Evidence for Sprint Review
+
+Se ejecutaron las suites del backend en la versión integrada para el TF. Vitest comprueba reglas de dominio y la integración HTTP; Cucumber ejecuta contra Express los pasos definidos en dos archivos Gherkin. Cada escenario utiliza almacenamiento temporal y simula la indisponibilidad de proveedores externos. El kit físico no interviene.
+
+| Pruebas | Comportamiento comprobado | Código |
+| --- | --- | --- |
+| Alertas | evaluateAlerts y shouldNotifyAgain: humedad y temperatura válidas, fallos de lectura y repetición de avisos. | [`alert-rules.test.ts`](https://github.com/EcoDrop-Org/AquaSave-Backend/blob/2908a09ce49fe7993d6dacc07cca1a7f236f874f/src/contexts/monitoring-alerts/domain/alert-rules.test.ts) |
+| Consumo | consumptionForEvent, consumptionForPeriod y compareWithBaseline: ciclos sin caudal, volúmenes estimados y periodos comparables. | [`water-consumption.test.ts`](https://github.com/EcoDrop-Org/AquaSave-Backend/blob/2908a09ce49fe7993d6dacc07cca1a7f236f874f/src/contexts/irrigation-intelligence/domain/water-consumption.test.ts) |
+| Lluvia | evaluateRainDeferral: planta expuesta o protegida; pronóstico estimado o vencido. | [`rain-deferral.test.ts`](https://github.com/EcoDrop-Org/AquaSave-Backend/blob/2908a09ce49fe7993d6dacc07cca1a7f236f874f/src/contexts/irrigation-intelligence/domain/rain-deferral.test.ts) |
+| Planes | Catálogo, plan predeterminado, vencimiento y prestaciones efectivas. | [`subscription.test.ts`](https://github.com/EcoDrop-Org/AquaSave-Backend/blob/2908a09ce49fe7993d6dacc07cca1a7f236f874f/src/contexts/service-plans/domain/subscription.test.ts) |
+| Plantas por foto | PlantInfoService.suggest: filtra candidatos sin foto y prueba alternativas de búsqueda. | [`plant-info.service.test.ts`](https://github.com/EcoDrop-Org/AquaSave-Backend/blob/2908a09ce49fe7993d6dacc07cca1a7f236f874f/src/contexts/irrigation-intelligence/infrastructure/plant-info.service.test.ts) |
+| Integración HTTP | Aislamiento entre cuentas y revocación de sesión al salir. | [`auth-flow.test.ts`](https://github.com/EcoDrop-Org/AquaSave-Backend/blob/2908a09ce49fe7993d6dacc07cca1a7f236f874f/src/contexts/identity-access/interfaces/http/auth-flow.test.ts) |
+
+**cuentas.feature.** US01, US02, US33 y TS08: registro de ambos perfiles, acceso, duplicado de correo y aislamiento entre cuentas. Código: [`cuentas.feature`](https://github.com/EcoDrop-Org/AquaSave-Backend/blob/2908a09ce49fe7993d6dacc07cca1a7f236f874f/features/cuentas.feature).
+
+<details>
+<summary>Ver el archivo Gherkin: cuentas.feature</summary>
+
+```gherkin
+# language: es
+Característica: Acceso a las plantas de la cuenta
+
+  @US01 @US02
+  Esquema del escenario: Registrar una cuenta y volver a ingresar con el perfil seleccionado
+    Dado que registro una cuenta con perfil "<perfil>"
+    Cuando inicio sesión con mi correo y contraseña
+    Entonces mi perfil autenticado es "<perfil>"
+
+    Ejemplos:
+      | perfil       |
+      | principiante |
+      | experto      |
+
+  @US01
+  Escenario: Rechazar un correo ya registrado
+    Dado que registro una cuenta con perfil "principiante"
+    Cuando intento registrar el mismo correo nuevamente
+    Entonces la API responde con estado 409
+
+  @TS08 @US33
+  Escenario: Mostrar a la segunda cuenta únicamente sus plantas
+    Dado que tengo una planta de albahaca en mi cuenta
+    Cuando ingreso con otra cuenta del mismo perfil
+    Entonces mi lista de plantas está vacía
+    Y la planta de la primera cuenta no aparece en la consulta de detalle
+```
+
+</details>
+
+**riego.feature.** US09, US10, US12–US14, US24, US34, US35, TS03 y TS12: telemetría, comandos, historial, recomendaciones y asistente sin ordenar riego desde el chat. Código: [`riego.feature`](https://github.com/EcoDrop-Org/AquaSave-Backend/blob/2908a09ce49fe7993d6dacc07cca1a7f236f874f/features/riego.feature).
+
+<details>
+<summary>Ver el archivo Gherkin: riego.feature</summary>
+
+```gherkin
+# language: es
+Característica: Monitoreo y solicitudes de riego por planta
+  Antecedentes:
+    Dado que tengo una planta de albahaca en mi cuenta
+
+  @US12 @US13
+  Escenario: Evitar el inicio de riego sin dispositivo conectado
+    Cuando solicito iniciar el riego de la planta
+    Entonces la API responde con estado 400
+    Y el dispositivo no tiene órdenes pendientes
+
+  @US09 @US10 @US12
+  Escenario: Consultar la lectura y el estado después de recibir telemetría
+    Dado que el kit ha comunicado una humedad de suelo de 20 y una temperatura de 25
+    Cuando consulto el detalle de la planta
+    Entonces veo la planta en línea con la humedad 20 y la temperatura 25
+
+  @US13 @US14 @US24
+  Escenario: Encolar las solicitudes de apertura y cierre de la planta consultada
+    Dado que el kit ha comunicado una humedad de suelo de 20 y una temperatura de 25
+    Cuando solicito iniciar el riego de la planta
+    Entonces queda pendiente una orden de apertura para la planta
+    Cuando el kit confirma la recepción de esa orden
+    Y solicito detener el riego
+    Entonces queda pendiente una orden de cierre para la planta
+    Y el historial de la cuenta conserva el evento manual
+
+  @US34 @TS03 @TS12
+  Escenario: Obtener orientación por reglas cuando los proveedores externos no están disponibles
+    Dado que el kit ha comunicado una humedad de suelo de 20 y una temperatura de 25
+    Cuando consulto la recomendación de mi planta
+    Entonces recibo un diagnóstico de atención por reglas con explicación y vigencia de diez minutos
+    Y el dispositivo no tiene órdenes pendientes
+
+  @US35 @TS12
+  Escenario: Consultar el asistente sobre mi planta sin activar el actuador
+    Dado que el kit ha comunicado una humedad de suelo de 20 y una temperatura de 25
+    Cuando pregunto por el estado de mi albahaca al asistente
+    Entonces recibo orientación para mi planta basada en la lectura de humedad
+    Y el dispositivo no tiene órdenes pendientes
+```
+
+</details>
+
+Los pasos ejecutables están en [`api.mjs`](https://github.com/EcoDrop-Org/AquaSave-Backend/blob/2908a09ce49fe7993d6dacc07cca1a7f236f874f/features/steps/api.mjs). Los nueve escenarios protegen recorridos anteriores que deben seguir funcionando después del incremento. No incluyen el diálogo real de Google ni una prueba de aceptación de extremo a extremo de todas las historias nuevas.
+
+| Repositorio | Rama de consulta | Commit | Commit Message | Contenido del cambio (resumen) | Fecha y hora de Lima |
+| --- | --- | --- | --- | --- | --- |
+| [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend) | main | [`f94a250`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/f94a25040c1218a1a77628cd413982c0b599552c) | feat(alerts): raise and list monitoring alerts from telemetry | Pruebas de reglas de alerta. | 01/12/2026 19:01 |
+| [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend) | main | [`a43f65a`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/a43f65a04b26681e593e6b8f4339aba5dcd11b5c) | feat(irrigation): skip reasons, rain deferral, estimated consumption | Pruebas de consumo y aplazamiento por lluvia. | 01/12/2026 19:07 |
+| [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend) | main | [`09cc4a7`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/09cc4a77bf37d2c106ebc7b30d96b34b8c13e4c8) | feat(plans): publish service plans and manage a subscription | Pruebas de catálogo, vigencia y prestaciones. | 01/12/2026 19:12 |
+| [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend) | main | [`dcfe8db`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/dcfe8dbf61c9260fb27faa1a58187adaf0eadbae) | fix(irrigation): always return plant options to choose a photo from | Pruebas de sugerencias de plantas y fotos. | 03/12/2026 13:45 |
+| [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend) | main | [`d28a52c`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/d28a52c5f22bdb1590bbc4b2a9848f9aec5dbe47) | test(acceptance): automatiza escenarios de cuenta y riego con Gherkin | Añade los archivos .feature, sus Steps y el comando de ejecución. | 04/12/2026 09:44 |
+| [AquaSave-Frontend](https://github.com/EcoDrop-Org/AquaSave-Frontend) | main | [`890894c`](https://github.com/EcoDrop-Org/AquaSave-Frontend/commit/890894c614bb9cef45b4da7c09e0ee23416fe008) | feat(plants,plans): pick a plant by photo, lay plans out for web | Incluye pruebas de widgets para selección por foto y disposición de planes. | 02/12/2026 23:49 |
+
+**Resultados del 4 de diciembre de 2026.** En el backend, `npm test` aprobó **61 de 61 pruebas** en nueve archivos. `npm run test:acceptance` compiló el proyecto y aprobó **9 de 9 escenarios y 39 de 39 pasos**. La misma suite figura como actualización en 7.2.1.4: aquí se atribuye su incorporación a diciembre y no se cuentan dos ejecuciones como cobertura distinta.
+
+Como comprobación complementaria se hicieron cuatro recorridos sobre una API local con datos de muestra: cambio de perfil de Principiante a Experto; catálogo, activación de Cuidado y retorno a Gratuito al cancelar; consulta de alertas abiertas en una cuenta nueva; y consulta de consumo y omisiones de una planta sin eventos. En este último caso la API devolvió consumo no disponible y ningún grupo de omisiones. Estos recorridos no forman parte del conteo de Cucumber.
+
+En Flutter existen [`plant_photo_picker_test.dart`](https://github.com/EcoDrop-Org/AquaSave-Frontend/blob/764358d2d5da80af68c8dcd9a759b15d08e6375c/test/plant_photo_picker_test.dart) y [`plans_layout_test.dart`](https://github.com/EcoDrop-Org/AquaSave-Frontend/blob/764358d2d5da80af68c8dcd9a759b15d08e6375c/test/plans_layout_test.dart). Se revisaron sus archivos; no se ejecutó Flutter en esta revisión. Los workflows de distribución no sustituyen ese resultado.
+
+##### 7.2.2.5. Execution Evidence for Sprint Review
+
+El recorrido comienza en la pantalla de acceso y continúa con una cuenta de prueba. En la aplicación, el usuario puede elegir una planta por su fotografía, revisar los avisos de monitoreo, interpretar el consumo del periodo y consultar su plan. Las figuras de este apartado corresponden a la aplicación en ejecución.
+
+**Cuenta.** El acceso incorpora Google y el flujo «Olvidé mi contraseña». La recuperación se demuestra con una cuenta de prueba; esta versión no entrega correos de recuperación.
+
+<p align="center">
+  <img src="image/tf1-s2-acceso.png" alt="Acceso a AquaSave con Google y opción de recuperar la contraseña" width="1000">
+</p>
+
+**Alta de una planta.** Desde Mis plantas se puede elegir «Otra planta», escribir un nombre y seleccionar la fotografía más cercana. El resultado es una sugerencia para que el usuario elija; no es identificación automática a partir de una foto tomada por el usuario.
+
+<p align="center">
+  <img src="image/tf1-s2-foto.png" alt="Selección de candidatos con fotos al agregar otra planta" width="1000">
+</p>
+
+**Alertas.** La vista presenta los avisos de la cuenta y permite distinguir los pendientes. Si no hay alertas, muestra el estado vacío; ese resultado por sí solo no demuestra que se haya recibido telemetría.
+
+<p align="center">
+  <img src="image/tf1-s2-alertas.png" alt="Alertas recientes de la cuenta de prueba y filtro de pendientes" width="1000">
+</p>
+
+**Análisis.** La vista diferencia el consumo estimado de la falta de datos y contrasta el periodo con el anterior cuando hay historial suficiente. El usuario también puede consultar los motivos de los ciclos omitidos.
+
+<p align="center">
+  <img src="image/tf1-s2-consumo.png" alt="Análisis del consumo de una planta y disponibilidad de la comparación" width="1000">
+</p>
+
+**Planes.** El catálogo permite comparar Gratuito, Cuidado y Huerto. El cambio de plan modifica la suscripción académica de la cuenta; no realiza cobros.
+
+<p align="center">
+  <img src="image/tf1-s2-planes.png" alt="Catálogo de planes con precios, vigencias y prestaciones en la aplicación" width="1000">
+</p>
+
+**Video de ejecución del Sprint 2:** [Pegar aquí el enlace al recorrido de la versión final, con acceso habilitado para el docente.]
+
+##### 7.2.2.6. Services Documentation Evidence for Sprint Review
+
+El contrato OpenAPI de AquaSave incorpora las operaciones de alertas, planes, acceso con Google, recuperación y análisis de riego. La tabla indica qué enviar y cómo interpretar las respuestas. Los ejemplos son abreviados; los identificadores de dispositivo y alerta corresponden a recursos de la cuenta autenticada.
+
+**Documentación desplegada:** [Swagger UI](https://aquasave-backend.onrender.com/api/docs/) · [OpenAPI JSON](https://aquasave-backend.onrender.com/api/openapi.json).
+
+**Repositorio:** [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend). **Cambio de documentación:** [`d83bd34`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/d83bd34a756748abfaa28aa1a1d518758781b863). **Documento fuente:** [`openapi-document.ts`](https://github.com/EcoDrop-Org/AquaSave-Backend/blob/2908a09ce49fe7993d6dacc07cca1a7f236f874f/src/openapi/openapi-document.ts).
+
+| Operación documentada | Entrada | Ejemplo de respuesta y significado |
+| --- | --- | --- |
+| `GET /api/auth/providers` | Pública; sin parámetros. | `200`, campo `google`: indica si el proveedor está habilitado. |
+| `POST /api/auth/google` | Pública; cuerpo con `idToken` de Google. | `201` al crear una cuenta o `200` para una existente; devuelve usuario y datos de sesión. |
+| `POST /api/auth/forgot-password` | Pública; `email` de una cuenta de prueba. | `200` y un mensaje. En el prototipo, para cuentas registradas el código vuelve en la respuesta; no se envía correo. |
+| `POST /api/auth/reset-password` | Pública; `token` de recuperación y `newPassword`. | `200` y mensaje de actualización. El código es de un solo uso y vence en una hora. |
+| `GET /api/alerts` | Sesión; `open=true` y `limit` opcionales. | `200`; en una cuenta nueva: `{"alerts":[],"summary":{"total":0,"open":0,"critical":0}}`. |
+| `GET /api/alerts/devices/{deviceId}` | Sesión, dispositivo propio; `limit` opcional. | `200` y `alerts`: avisos de esa unidad. |
+| `POST /api/alerts/{alertId}/resolve` | Sesión e identificador del aviso. | `204`, sin cuerpo: aviso atendido. |
+| `GET /api/plans` | Pública; sin parámetros. | `200` y `plans`. Ejemplo de un elemento: `id: cuidado`, `pricePen: 12`, `validityDays: 30`. |
+| `GET /api/plans/subscription` | Sesión; sin cuerpo. | `200`; devuelve `subscription`, `status`, `plan` y `expired`. |
+| `POST /api/plans/subscription` | Sesión; p. ej., `{"planId":"cuidado"}`. | `200` con el plan efectivo. Repetir la misma suscripción vigente no amplía el plazo. |
+| `DELETE /api/plans/subscription` | Sesión; sin cuerpo. | `200`; la cuenta vuelve a las prestaciones de Gratuito. |
+| `GET /api/irrigation/devices/{deviceId}/consumption` | Sesión y unidad propia; `days` de 1 a 365; por defecto, 7. | `200`; incluye `periodDays`, `consumption` y `baseline`. Sin eventos aprovechables, el método de consumo es `unavailable`. |
+| `GET /api/irrigation/devices/{deviceId}/skipped` | Sesión y unidad propia. | `200`; separa `skipped`, cantidad de ejecutados y motivos agrupados en `groups`. |
+| `POST /api/irrigation/devices/{deviceId}/recommendation/decision` | Sesión; `action` (accepted o dismissed), `recommendedLevel`; nota opcional. | `201`; devuelve `decision` e `irrigationStarted`. Si se descarta, se registra la decisión sin iniciar riego. |
+
+**Diferencias entre documentación e implementación.** En el acceso con Google, el contrato publicado enumera HTTP 200; el controlador también devuelve 201 al crear una cuenta. La aplicación también utiliza `PATCH /api/auth/me` para actualizar `profileType` y `GET /api/irrigation/plant-suggestions?q=menta` para obtener `suggestions` con nombre común, nombre científico e imagen. Ambas se verificaron en el código, pero no figuran como operaciones en el OpenAPI publicado al 04/12. Sus implementaciones están en [`auth.routes.ts`](https://github.com/EcoDrop-Org/AquaSave-Backend/blob/2908a09ce49fe7993d6dacc07cca1a7f236f874f/src/contexts/identity-access/interfaces/http/auth.routes.ts) y [`irrigation.routes.ts`](https://github.com/EcoDrop-Org/AquaSave-Backend/blob/2908a09ce49fe7993d6dacc07cca1a7f236f874f/src/contexts/irrigation-intelligence/interfaces/http/irrigation.routes.ts).
+
+La consulta pública del catálogo permite contrastar los planes que recibe la aplicación con el contenido de la API. La segunda interacción muestra el resumen de alertas que corresponde a una cuenta de prueba.
+
+<p align="center">
+  <img src="image/tf1-s2-swagger-planes.png" alt="Swagger UI: GET /api/plans con respuesta HTTP 200 y catálogo" width="1000">
+</p>
+
+<p align="center">
+  <img src="image/tf1-s2-swagger-alertas.png" alt="Swagger UI: GET /api/alerts con respuesta HTTP 200 para una cuenta de prueba" width="1000">
+</p>
+
+##### 7.2.2.7. Software Deployment Evidence for Sprint Review
+
+AquaSave mantiene la landing en GitHub Pages, el cliente web en Firebase Hosting, la distribución de Android en Firebase App Distribution y la API en Render con PostgreSQL. La EdgeAPI continúa en Fly.io. Durante el sprint cambiaron las compilaciones del cliente para incluir la configuración de Google y la dirección de la API. El backend también modificó su arranque para que el punto de salud informe del estado de la base de datos.
+
+**Cambios de configuración:** [`e42c13f`](https://github.com/EcoDrop-Org/AquaSave-Frontend/commit/e42c13fd1499635d559fc34408d11439db00b910) (parámetros de las compilaciones), [`d2aaea4`](https://github.com/EcoDrop-Org/AquaSave-Frontend/commit/d2aaea40369f6d4bff1a4c02f15610006b1d0b83) (Flutter 3.38.4 en los workflows) y [`33fe0e7`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/33fe0e70e3252be20b9ffaeb2b49c3020c8fa061) (arranque y salud del backend).
+
+| Producto | Evidencia de la entrega |
+| --- | --- |
+| Landing | [GitHub Pages](https://ecodrop-org.github.io/AquaSave-LandingPage/) respondió HTTP 200 el 04/12. No se identificó una nueva versión de código de la landing durante la ventana técnica revisada. |
+| Web | [Firebase Hosting](https://aquasave-cae9e.web.app/) respondió HTTP 200 el 04/12. El [workflow del 03/12](https://github.com/EcoDrop-Org/AquaSave-Frontend/actions/runs/47178710543) finalizó con éxito sobre `764358d`. |
+| Android | El [workflow de Firebase App Distribution del 03/12](https://github.com/EcoDrop-Org/AquaSave-Frontend/actions/runs/47178710723) compiló y distribuyó el APK del mismo commit a testers. Esta evidencia acredita distribución, no que se haya probado el acceso con Google en un teléfono. |
+| Backend y PostgreSQL | Render registró el despliegue exitoso del 03/12 para `dcfe8db`. El 04/12, [/health](https://aquasave-backend.onrender.com/health) devolvió HTTP 200, `status: ok`, `environment: production` y `database: ready`. También respondieron HTTP 200 el contrato y el catálogo público. |
+| EdgeAPI y kit | [Fly.io /health](https://aquasave-edgeapi.fly.dev/health) respondió HTTP 200 el 04/12 con `status: ok` y `service: aquasave-edge`. Es una comprobación del servicio HTTP. No acredita recepción MQTT, activación de la bomba ni ahorro real de agua. |
+
+<p align="center">
+  <img src="image/render-deploy-log2.png" alt="Despliegue del backend de AquaSave en Render el 3 de diciembre de 2026" width="1000">
+</p>
+
+*Render informa que aplicó las migraciones y que el servicio quedó activo.*
+
+<p align="center">
+  <img src="image/tf1-s2-firebase-web.png" alt="Ejecución satisfactoria del workflow de publicación web en Firebase Hosting" width="1000">
+</p>
+
+<p align="center">
+  <img src="image/tf1-s2-firebase-android.png" alt="Ejecución satisfactoria del workflow de distribución Android en Firebase" width="1000">
+</p>
+
+##### 7.2.2.8. Team Collaboration Insights during Sprint
+
+La incorporación de las funciones se puede seguir entre los repositorios. Por ejemplo, el catálogo de planes se implementó en el backend y el cliente añadió la pantalla que lo consulta. En el caso de la selección de plantas, el backend entrega candidatos con foto y el cliente permite elegir uno antes de continuar el registro.
+
+Para distinguir la implementación de diciembre de las correcciones anteriores de TB2, la siguiente fotografía de actividad abarca **del 1 al 4 de diciembre de 2026, hora de Lima**, hasta las revisiones indicadas. Se contaron commits sin fusiones alcanzables desde la rama consultada. El intervalo de análisis no sustituye las fechas oficiales del planning.
+
+| Repositorio | Rama y corte | Commits sin fusiones | Autoría observable |
+| --- | --- | --- | --- |
+| [AquaSave-Frontend](https://github.com/EcoDrop-Org/AquaSave-Frontend/commits/main/) | main · [`764358d`](https://github.com/EcoDrop-Org/AquaSave-Frontend/commit/764358d2d5da80af68c8dcd9a759b15d08e6375c) | 12 | matthewsrt29 |
+| [AquaSave-Backend](https://github.com/EcoDrop-Org/AquaSave-Backend/commits/main/) | main · [`2908a09`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/2908a09ce49fe7993d6dacc07cca1a7f236f874f) | 13 | matthewsrt29 (12), luisprr (1) |
+| [AquaSave-Report](https://github.com/EcoDrop-Org/AquaSave-Report/commits/develop/) | develop · [`a80d8da`](https://github.com/EcoDrop-Org/AquaSave-Report/commit/a80d8da27c457879a9811486f000d827fdea5bdc) | 12 | Luis Gustavo Román Pajuelo (10), Luis Piero Rodríguez Rodríguez (2) |
+| [AquaSave-LandingPage](https://github.com/EcoDrop-Org/AquaSave-LandingPage/commits/main/) | main · [`eb458b8`](https://github.com/EcoDrop-Org/AquaSave-LandingPage/commit/eb458b8b10cee78d90f69e72b0f1ef1091c7e84f) | 0 | Sin cambios en la rama para este intervalo. |
+| [AquaSave-EdgeAPI](https://github.com/EcoDrop-Org/AquaSave-EdgeAPI/commits/main/) | main · [`9741ecf`](https://github.com/EcoDrop-Org/AquaSave-EdgeAPI/commit/9741ecf6c7496f4e110fe1f1900047ecaf24cb9c) | 0 | Sin cambios en la rama para este intervalo. |
+| [AquaSave-Device](https://github.com/EcoDrop-Org/AquaSave-Device/commits/main/) | main · [`fbf584f`](https://github.com/EcoDrop-Org/AquaSave-Device/commit/fbf584f3d573f5a20bacee848de4e90a41ef8d61) | 0 | Sin cambios en la rama para este intervalo. |
+
+| Integrante | Aporte y evidencia |
+| --- | --- |
+| Steven Mathew Roca Tineo | Implementó las reglas y vistas del incremento. Ejemplo: [`09cc4a7`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/09cc4a77bf37d2c106ebc7b30d96b34b8c13e4c8) publica los planes y [`f2e61a9`](https://github.com/EcoDrop-Org/AquaSave-Frontend/commit/f2e61a90e708c09945217df39adc34b78218d737) incorpora la pantalla que los consume. |
+| Luis Piero Rodríguez Rodríguez | Automatizó escenarios de cuenta y riego con Gherkin y Steps en [`d28a52c`](https://github.com/EcoDrop-Org/AquaSave-Backend/commit/d28a52c5f22bdb1590bbc4b2a9848f9aec5dbe47) y corrigió evidencias del informe en [`7f4cc9b`](https://github.com/EcoDrop-Org/AquaSave-Report/commit/7f4cc9bcd7cda192b50f76307fed601e9dc62a29). |
+| Luis Gustavo Román Pajuelo | Actualizó la evidencia de despliegue en [`8e9f63a`](https://github.com/EcoDrop-Org/AquaSave-Report/commit/8e9f63a0578334d6ec887e477792708d48e01337) y los recorridos documentados en [`4d3950a`](https://github.com/EcoDrop-Org/AquaSave-Report/commit/4d3950aec13f75001a1a54bc77dd328e66a41193). Son aportes de documentación. [Agregar el enlace del aporte de implementación o validación técnica del Sprint 2, si lo hubo.] |
+| Sandra Paula Luyo Correo | [Indicar el producto, la actividad concreta del Sprint 2 y su evidencia fechada: commit, PR revisado o prueba registrada.] |
+| Maylhy Olinda Gutiérrez Condo | [Indicar el producto, la actividad concreta del Sprint 2 y su evidencia fechada: commit, PR revisado o prueba registrada.] |
+
+<p align="center">
+  <img src="image/tf1-s2-commits-backend.png" alt="GitHub: actividad de implementación y pruebas en AquaSave-Backend durante el periodo analizado" width="1000">
+</p>
+
+<p align="center">
+  <img src="image/tf1-s2-commits-frontend.png" alt="GitHub: actividad del cliente web y móvil en AquaSave-Frontend durante el periodo analizado" width="1000">
+</p>
 
 ### 7.3. Validation Interviews
 
